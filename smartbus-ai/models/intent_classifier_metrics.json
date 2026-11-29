@@ -1,0 +1,86 @@
+{
+  "overall_accuracy": 0.6312,
+  "cv_mean_accuracy": 0.6308,
+  "cv_std": 0.0642,
+  "classification_report": {
+    "bus_status": {
+      "precision": 0.38461538461538464,
+      "recall": 0.4166666666666667,
+      "f1-score": 0.4,
+      "support": 12.0
+    },
+    "crowd_query": {
+      "precision": 0.8,
+      "recall": 0.4,
+      "f1-score": 0.5333333333333333,
+      "support": 10.0
+    },
+    "eta_query": {
+      "precision": 0.5652173913043478,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.6842105263157895,
+      "support": 15.0
+    },
+    "greeting": {
+      "precision": 0.5454545454545454,
+      "recall": 0.46153846153846156,
+      "f1-score": 0.5,
+      "support": 13.0
+    },
+    "help": {
+      "precision": 0.1111111111111111,
+      "recall": 0.09090909090909091,
+      "f1-score": 0.1,
+      "support": 11.0
+    },
+    "next_bus": {
+      "precision": 0.8823529411764706,
+      "recall": 0.9375,
+      "f1-score": 0.9090909090909091,
+      "support": 16.0
+    },
+    "route_guide": {
+      "precision": 0.7777777777777778,
+      "recall": 1.0,
+      "f1-score": 0.875,
+      "support": 14.0
+    },
+    "schedule_info": {
+      "precision": 0.6842105263157895,
+      "recall": 0.8125,
+      "f1-score": 0.7428571428571429,
+      "support": 16.0
+    },
+    "stop_info": {
+      "precision": 0.2222222222222222,
+      "recall": 0.15384615384615385,
+      "f1-score": 0.18181818181818182,
+      "support": 13.0
+    },
+    "thanks": {
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9166666666666666,
+      "support": 12.0
+    },
+    "weather_impact": {
+      "precision": 1.0,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.7142857142857143,
+      "support": 9.0
+    },
+    "accuracy": 0.6312056737588653,
+    "macro avg": {
+      "precision": 0.6263298696949378,
+      "recall": 0.6010772056226602,
+      "f1-score": 0.5961147703970671,
+      "support": 141.0
+    },
+    "weighted avg": {
+      "precision": 0.6258834755725893,
+      "recall": 0.6312056737588653,
+      "f1-score": 0.6132614741237361,
+      "support": 141.0
+    }
+  }
+}

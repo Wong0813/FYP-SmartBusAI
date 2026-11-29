@@ -1,0 +1,13 @@
+{
+  "base_model_zero_shot": {
+    "mae_seconds": 256.14,
+    "rmse_seconds": 399.85,
+    "r2_score": 0.0885
+  },
+  "upsi_finetuned_model": {
+    "mae_seconds": 142.41,
+    "rmse_seconds": 219.34,
+    "r2_score": 0.7257
+  },
+  "error_reduction_percent": 44.4
+}

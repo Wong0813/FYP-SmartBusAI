@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Raw MTA datasets (5.5GB total — DO NOT commit)
+data/raw/*.csv
+data/raw/*.gz
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Firebase credentials (NEVER commit)
+serviceAccountKey.json
+google-services.json
+
+# Model temp files
+models/*.tmp
+
+# Realtime training data (generated at runtime)
+data/realtime/labeled_trips.csv
+data/realtime/training_log.json
+
+# Logs
+*.log

@@ -1,0 +1,175 @@
+{
+  "intents": [
+    {
+      "tag": "next_bus",
+      "patterns": [
+        "下一班去ENTITY几点",
+        "next bus to ENTITY",
+        "when is the next bus to ENTITY",
+        "几点有巴士去ENTITY",
+        "what time bus go to ENTITY",
+        "ada bas ke ENTITY tak",
+        "pukul berapa bas ke ENTITY",
+        "bila bas seterusnya ke ENTITY",
+        "next bus ENTITY",
+        "bas ke ENTITY",
+        "下一班巴士去ENTITY",
+        "ENTITY几点有巴士",
+        "when next bus ENTITY",
+        "bus to ENTITY what time",
+        "saya nak pergi ENTITY pukul berapa",
+        "nak ke ENTITY ada bas pukul berapa"
+      ]
+    },
+    {
+      "tag": "route_guide",
+      "patterns": [
+        "从ENTITY去ENTITY怎么坐",
+        "how to go from ENTITY to ENTITY",
+        "我要从ENTITY去ENTITY",
+        "route from ENTITY to ENTITY",
+        "macam mana nak pergi dari ENTITY ke ENTITY",
+        "cara pergi ENTITY dari ENTITY",
+        "how go ENTITY to ENTITY",
+        "ENTITY到ENTITY怎么走",
+        "坐什么巴士从ENTITY到ENTITY",
+        "which bus ENTITY to ENTITY",
+        "saya nak pergi dari ENTITY ke ENTITY",
+        "nak pergi ENTITY dari ENTITY naik apa",
+        "bagaimana ke ENTITY dari ENTITY",
+        "from ENTITY to ENTITY which bus"
+      ]
+    },
+    {
+      "tag": "eta_query",
+      "patterns": [
+        "巴士还有多久到",
+        "how long until bus arrives",
+        "bus eta",
+        "巴士几分钟到ENTITY",
+        "berapa lama bas sampai",
+        "bila bas sampai ENTITY",
+        "how many minutes bus arrive",
+        "巴士什么时候到",
+        "when will bus arrive",
+        "bus still how long",
+        "巴士到了吗",
+        "has bus arrived",
+        "lama lagi bas sampai",
+        "berapa minit lagi bas sampai",
+        "bas dah sampai belum"
+      ]
+    },
+    {
+      "tag": "bus_status",
+      "patterns": [
+        "ENTITY现在在哪",
+        "where is ENTITY now",
+        "ENTITY status",
+        "ENTITY在哪里",
+        "di mana ENTITY sekarang",
+        "bas ENTITY kat mana",
+        "ENTITY location",
+        "ENTITY巴士在哪",
+        "track ENTITY",
+        "ENTITY的位置",
+        "ENTITY dekat mana",
+        "ENTITY bus where"
+      ]
+    },
+    {
+      "tag": "schedule_info",
+      "patterns": [
+        "周六有哪些路线",
+        "what routes on saturday",
+        "weekday schedule",
+        "today bus schedule",
+        "jadual bas hari ini",
+        "laluan apa hari sabtu",
+        "今天有什么巴士",
+        "what bus available today",
+        "bus timetable",
+        "时间表",
+        "jadual",
+        "schedule",
+        "今天有哪些路线运行",
+        "which routes running today",
+        "bas apa jalan hari ini",
+        "jadual bas sabtu"
+      ]
+    },
+    {
+      "tag": "stop_info",
+      "patterns": [
+        "ENTITY是什么地方",
+        "where is ENTITY",
+        "ENTITY location",
+        "哪个站靠近图书馆",
+        "di mana ENTITY",
+        "ENTITY kat mana",
+        "ENTITY是哪里",
+        "what is ENTITY",
+        "nearest stop to library",
+        "最近的站在哪",
+        "stesen terdekat",
+        "where is nearest stop",
+        "ENTITY在校园哪个位置"
+      ]
+    },
+    {
+      "tag": "crowd_query",
+      "patterns": [
+        "ENTITY现在人多吗",
+        "is ENTITY crowded",
+        "ENTITY拥挤吗",
+        "how crowded is ENTITY",
+        "ENTITY ramai tak",
+        "ENTITY sesak tak",
+        "人多不多",
+        "is it busy now",
+        "现在巴士挤不挤",
+        "bus crowded or not"
+      ]
+    },
+    {
+      "tag": "weather_impact",
+      "patterns": [
+        "下雨巴士会延迟吗",
+        "will rain affect bus",
+        "雨天巴士准时吗",
+        "bus delay when rain",
+        "hujan bas lambat tak",
+        "kalau hujan bas delay tak",
+        "天气影响巴士吗",
+        "weather bus impact",
+        "raining bus late"
+      ]
+    },
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "你好", "hey", "halo", "hai",
+        "good morning", "selamat pagi", "早上好",
+        "good afternoon", "selamat petang",
+        "assalamualaikum", "salam"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you", "谢谢", "thanks", "terima kasih", "tq",
+        "多谢", "感谢", "thx", "ok thanks", "好的谢谢",
+        "tenkiu", "thank u"
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help", "帮助", "你能做什么", "what can you do",
+        "tolong", "bantuan", "how to use",
+        "怎么用", "功能", "features",
+        "apa yang kamu boleh buat"
+      ]
+    }
+  ]
+}

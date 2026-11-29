@@ -1,0 +1,39 @@
+{
+  "mae_seconds": 22.33,
+  "mae_minutes": 0.37,
+  "rmse_seconds": 46.13,
+  "r2_score": 0.8113,
+  "mape_percent": 42.49,
+  "best_params": {
+    "colsample_bytree": 0.85,
+    "learning_rate": 0.08,
+    "max_depth": 5,
+    "n_estimators": 150,
+    "subsample": 0.85
+  },
+  "train_size": 76750,
+  "test_size": 19188,
+  "feature_count": 20,
+  "features": [
+    "distance_km",
+    "log_distance",
+    "distance_bucket",
+    "hour",
+    "minute",
+    "day_of_week",
+    "is_weekend",
+    "is_rush_hour",
+    "time_period",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "proximity_code",
+    "delay_seconds",
+    "delay_minutes",
+    "is_delayed",
+    "delay_bucket",
+    "dist_x_rush",
+    "dist_x_period"
+  ]
+}

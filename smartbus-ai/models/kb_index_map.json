@@ -1,0 +1,3682 @@
+[
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "How often do the buses run?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "What is the bus frequency?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "How frequent is the bus service?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "How many minutes between each bus?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "What's the gap between buses?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "Do buses come every 30 minutes?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "Berapa kerap bas beroperasi?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "Berapa minit sekali bas jalan?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "Selang masa bas berapa lama?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "Kekerapan bas UPSI macam mana?"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "巴士多久来一趟？"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "几分钟有一班巴士？"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "平时和周末发车时间一样吗？"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "巴士间隔多少分钟？"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "发车频率是什么？"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "巴士多久一班？"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "每隔多久有一趟车？"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "frequency"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "interval"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "how often"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "bila"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "berapa kerap"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "selang masa"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "多久一趟"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "几分钟一班"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "间隔"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "频率"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "发车时间"
+  },
+  {
+    "kb_idx": 0,
+    "id": "schedule_frequency",
+    "text": "kekerapan"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "What are the bus operating hours?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "When is the first and last bus?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "What time does the first bus start?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "When does the last bus leave?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "Until what time do buses operate?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "Are buses running now?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "Is the bus service still running at 9pm?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "Pukul berapa bas mula dan tamat?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "Waktu operasi bas UPSI?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "Bas pertama pukul berapa?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "Bas terakhir pukul berapa?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "Adakah bas masih jalan sekarang?"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "巴士几点开始几点结束？"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "首班车和末班车是什么时候？"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "巴士运营时间是几点到几点？"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "现在还有巴士吗？"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "晚上九点还有巴士吗？"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "最后一班车几点？"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "operating hours"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "first bus"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "last bus"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "time"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "pukul berapa"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "waktu operasi"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "bas pertama"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "bas terakhir"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "几点开始"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "首班车"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "末班车"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "运营时间"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "operation time"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "开门"
+  },
+  {
+    "kb_idx": 1,
+    "id": "operating_hours",
+    "text": "收工"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "Which bus goes to the library?"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "How to go to Perpustakaan Tuanku Bainun?"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "How do I get to the library from my hostel?"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "What bus should I take to the library?"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "Where is the main library?"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "I want to go study at the library"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "Bus to library please"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "Bas mana pergi perpustakaan?"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "Macam mana nak pergi perpustakaan?"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "Saya nak pergi perpustakaan"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "Hentian perpustakaan yang mana?"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "去图书馆要坐哪趟车？"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "哪个站是图书馆？"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "去图书馆借书怎么去"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "我要去图书馆自习"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "图书馆在哪里？怎么去？"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "从宿舍去图书馆坐什么车？"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "library"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "perpustakaan"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "tuanku bainun"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "pss"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "buku"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "pinjam buku"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "图书馆"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "还书"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "自习室"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "去图书馆"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "借书"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "study"
+  },
+  {
+    "kb_idx": 2,
+    "id": "library_stop",
+    "text": "revision"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "Which bus goes to the stadium?"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "How to reach Scholar Suites or Sports Center?"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "I want to go to the gym"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "Bus to sports complex"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "How to get to Scholar Suites?"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "Where is the swimming pool?"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "Take me to the stadium"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "Bas mana pergi stadium atau Scholar Suites?"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "Macam mana nak ke pusat sukan?"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "Saya nak pergi Scholar Suites"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "Bas ke stadium naik apa?"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "去操场坐什么车？"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "去体育馆怎么走？"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "去 Scholar Suites 怎么走？"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "我要去运动场"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "游泳池在哪个站？"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "怎么去大操场？"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "stadium"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "sports"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "scholar suites"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "ss"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "padang"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "kolam renang"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "sukan"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "操场"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "体育馆"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "大操场"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "游泳池"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "健身房"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "gym"
+  },
+  {
+    "kb_idx": 3,
+    "id": "stadium_sports",
+    "text": "exercise"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "How do I get to the student clinic?"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "Which bus goes to Pusat Kesihatan Pelajar?"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "I'm not feeling well, where is the clinic?"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "Bus to the health center"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "Where can I see a doctor on campus?"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "I need to go to the medical center"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "Is there a clinic on campus?"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "Bas apa pergi ke klinik UPSI?"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "Saya tak sihat, klinik dekat mana?"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "Macam mana nak ke pusat kesihatan?"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "Di mana klinik pelajar?"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "去校医院怎么坐车？"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "生病看医生在哪个站下？"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "我不舒服，诊所在哪里？"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "校园里有诊所吗？"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "怎么去医务室？"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "clinic"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "hospital"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "health center"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "klinik"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "pusat kesihatan"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "pkr"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "sakit"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "doktor"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "校医院"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "医务室"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "诊所"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "生病"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "看医生"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "sick"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "doctor"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "medical"
+  },
+  {
+    "kb_idx": 4,
+    "id": "health_clinic",
+    "text": "unwell"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "Which bus goes to lecture hall DKP or KA?"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "How to go to class in Kompleks Akademik?"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "I have a lecture at DKP, which bus?"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "Bus to the academic building"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "How to get to class?"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "Which stop for the lecture hall?"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "I need to go to my tutorial class"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "Bas ke Dewan Kuliah Pusat DKP?"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "Macam mana nak ke Kompleks Akademik?"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "Saya ada kelas kat DKP"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "Hentian mana untuk dewan kuliah?"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "去 DKP 大讲堂坐什么车？"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "去上课在哪个站下？"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "教学楼怎么去？"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "我有课在学术楼，坐什么车？"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "去教室怎么坐巴士？"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "academic"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "class"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "lecture"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "dkp"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "ka"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "kuliah"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "dewan kuliah"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "kelas"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "dewan"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "教学楼"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "上课"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "阶梯教室"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "学术楼"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "大礼堂"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "classroom"
+  },
+  {
+    "kb_idx": 5,
+    "id": "academic_complex",
+    "text": "tutorial"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Does rain cause bus delay?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "What happens if it rains heavily?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Will the bus be late because of rain?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Is the bus delayed due to weather?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Should I leave early when it's raining?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Do I need an umbrella at the bus stop?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Bus delay because of weather?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Adakah bas lambat jika hujan lebat?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Kalau hujan bas delay tak?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Hujan lebat bas masih jalan?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "Cuaca buruk bas beroperasi?"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "下雨天巴士会慢吗？"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "下大雨对到站时间有什么影响？"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "下雨巴士会延迟吗？"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "天气不好巴士还来吗？"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "暴雨天怎么办？"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "雨天出行建议"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "rain"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "weather"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "heavy rain"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "storm"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "hujan"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "lebat"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "ribut"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "cuaca"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "下雨"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "暴雨"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "堵车"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "天气"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "迟到"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "delay"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "late"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "umbrella"
+  },
+  {
+    "kb_idx": 6,
+    "id": "rain_traffic",
+    "text": "wet"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "How can I contact the bus driver?"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "Where to see driver phone number?"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "I left my bag on the bus, who do I call?"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "Can I call the bus driver?"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "Driver's phone number?"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "I lost something on the bus"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "How to reach the driver of Laluan 3?"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "Contact number for bus driver"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "Bagaimana cara menghubungi pemandu bas?"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "Nombor telefon pemandu?"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "Saya tertinggal beg dalam bas"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "Boleh hubungi pemandu bas tak?"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "怎么联系巴士司机？"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "可以打电话给司机吗？"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "东西落在车上怎么办？"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "司机电话号码多少？"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "我的东西忘在巴士上了"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "driver"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "phone"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "call"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "contact"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "pemandu"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "nombor telefon"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "hubungi"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "telefon"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "司机"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "电话"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "联系方式"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "打给司机"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "失物招领"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "落东西"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "lost item"
+  },
+  {
+    "kb_idx": 7,
+    "id": "driver_contact",
+    "text": "left something"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Hello"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Hi"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Hey there"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Good morning"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Good afternoon"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Good evening"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Yo what's up"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Hai"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Helo"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Selamat pagi"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Selamat petang"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Assalamualaikum"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "Salam"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "你好"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "哈喽"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "嗨"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "早上好"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "在吗"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "你在吗"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "hello"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "hi"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "hey"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "good morning"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "hai"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "selamat pagi"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "assalamualaikum"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "salam"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "yo"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "sup"
+  },
+  {
+    "kb_idx": 8,
+    "id": "greeting",
+    "text": "howdy"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Is the campus bus free?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "How much is the bus fare?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Do I need to pay for the bus?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Is it free to ride?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "How much does it cost?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Do I need a ticket?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Is there any charge for the bus?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Free bus?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Adakah bas kampus ini percuma?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Berapa tambang bas?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Kena bayar ke naik bas?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Bas percuma ke?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "Ada tiket tak?"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "校园巴士要钱吗？"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "坐巴士多少钱？"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "坐车要不要钱"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "巴士是免费的吗"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "需要买票吗？"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "fare"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "ticket"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "cost"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "free"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "bayar"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "tiket"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "tambang"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "percuma"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "多少钱"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "免费"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "车费"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "车票"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "要钱吗"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "收费"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "price"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "charge"
+  },
+  {
+    "kb_idx": 9,
+    "id": "fare_cost",
+    "text": "pay"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "When is the next bus?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "Next bus please"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "When is the bus coming?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "How long until the next bus arrives?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "Bus ETA?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "When will the bus come?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "Is the bus coming soon?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "How many more minutes?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "Bila bas seterusnya?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "Berapa lama lagi bas sampai?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "Bas bila nak sampai?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "Berapa minit lagi?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "Bas dah sampai belum?"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "下一班巴士什么时候来？"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "巴士还有多久到？"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "巴士几分钟到？"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "巴士到了没有？"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "下一班车什么时候到？"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "车来了吗？"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "next bus"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "when"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "arriving"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "eta"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "coming"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "seterusnya"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "sampai"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "tiba"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "下一班"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "到站"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "几点"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "还有多久"
+  },
+  {
+    "kb_idx": 10,
+    "id": "next_bus_eta",
+    "text": "多久到"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Where is the bus now?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Can I track the bus?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "What's the current location of the bus?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Is there live tracking?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Bus GPS location?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Where is Laluan 1 now?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Show me bus location"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "How do I track the bus in real time?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Bas kat mana sekarang?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Di mana bas sekarang?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Boleh track bas tak?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "Lokasi bas masa sekarang?"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "巴士现在在哪？"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "可以追踪巴士位置吗？"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "巴士的实时位置在哪看？"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "怎么看巴士在哪里？"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "路线1的巴士在哪？"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "where"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "location"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "track"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "position"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "status"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "kat mana"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "di mana"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "在哪"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "位置"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "追踪"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "GPS"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "live"
+  },
+  {
+    "kb_idx": 11,
+    "id": "bus_status_tracking",
+    "text": "real-time"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "Is the bus crowded right now?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "How crowded is it?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "Is it busy at KAB stop?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "Are there many people waiting?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "Is the bus full?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "How many passengers on the bus?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "Is it packed?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "Bas ramai tak sekarang?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "Sesak tak bas?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "Ramai orang kat hentian?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "Bas penuh tak?"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "现在巴士挤不挤？"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "人多不多？"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "车上人多吗？"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "站台人多吗？"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "巴士满了吗？"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "crowded"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "busy"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "people"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "packed"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "full"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "ramai"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "sesak"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "penuh"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "人多"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "拥挤"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "挤"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "满"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "passenger"
+  },
+  {
+    "kb_idx": 12,
+    "id": "crowd_query",
+    "text": "ridership"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "Who are you?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "What are you?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "What's your name?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "Tell me about yourself"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "What can you do?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "What are your features?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "Are you a real person?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "Are you AI?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "Siapa kamu?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "Apa yang kamu boleh buat?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "Kamu ni siapa?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "Kamu robot ke?"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "你是谁呀？"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "你叫什么名字？"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "你能做什么？"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "你是AI吗？"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "你有什么功能？"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "介绍一下你自己"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "who are you"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "what are you"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "your name"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "introduce yourself"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "siapa kamu"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "apa kamu"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "你是谁"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "你叫什么"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "自我介绍"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "what can you do"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "features"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "能做什么"
+  },
+  {
+    "kb_idx": 13,
+    "id": "bot_identity",
+    "text": "功能"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "Bye"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "Goodbye"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "See you later"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "Bye bye"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "Gotta go"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "Talk to you later"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "See ya"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "Bye bye, thank you"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "Selamat tinggal"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "Jumpa lagi"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "Dah, terima kasih"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "再见"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "拜拜"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "88"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "下次见"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "我走了"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "好的拜拜"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "bye"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "goodbye"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "see you"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "later"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "selamat tinggal"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "jumpa lagi"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "bye bye"
+  },
+  {
+    "kb_idx": 14,
+    "id": "goodbye",
+    "text": "走了"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "Thank you"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "Thanks!"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "Thank you so much"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "Thanks a lot"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "Thx"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "That was helpful"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "I appreciate it"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "Thanks for the help"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "Terima kasih"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "TQ"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "Tenkiu"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "Terima kasih banyak"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "谢谢"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "多谢"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "谢谢你"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "感谢帮忙"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "好的谢谢"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "太感谢了"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "thank"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "thanks"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "terima kasih"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "tq"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "感谢"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "appreciated"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "helpful"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "thx"
+  },
+  {
+    "kb_idx": 15,
+    "id": "thanks",
+    "text": "tenkiu"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "Help"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "How do I use this?"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "What can I ask?"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "I need help"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "How does this chatbot work?"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "Give me some examples"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "What should I type?"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "Tutorial please"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "Tolong"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "Bantuan"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "Macam mana nak guna?"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "Apa soalan boleh tanya?"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "帮助"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "怎么用这个聊天机器人？"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "我可以问什么？"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "教我怎么用"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "给我一些例子"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "help"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "guide"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "how to use"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "bantuan"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "tolong"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "怎么用"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "教程"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "使用说明"
+  },
+  {
+    "kb_idx": 16,
+    "id": "help_guide",
+    "text": "tutorial"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "How are you?"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "What's up?"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "How's it going?"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "Are you doing well?"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "I'm bored"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "I'm tired"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "Having a bad day"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "I'm happy today"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "How's your day?"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "Apa khabar?"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "Macam mana hari ni?"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "Kamu sihat?"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "Saya bosan"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "你好吗？"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "最近怎么样？"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "心情不好"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "好无聊啊"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "今天过得怎么样？"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "how are you"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "what's up"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "bored"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "tired"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "happy"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "sad"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "apa khabar"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "macam mana"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "你好吗"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "心情"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "无聊"
+  },
+  {
+    "kb_idx": 17,
+    "id": "casual_chat_mood",
+    "text": "开心"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "You're awesome!"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "Great job!"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "You're so helpful"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "Nice answer"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "You're smart"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "Good bot"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "This is really useful"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "I love this app"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "Bagus!"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "Pandai kamu"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "Hebat la"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "App ni best"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "你好棒！"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "太厉害了"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "好用！"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "你好聪明"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "真不错"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "good"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "great"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "awesome"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "nice"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "smart"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "clever"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "bagus"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "pandai"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "hebat"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "棒"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "厉害"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "好用"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "聪明"
+  },
+  {
+    "kb_idx": 18,
+    "id": "compliment",
+    "text": "赞"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "You're useless"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "That's wrong"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "Bad answer"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "You don't understand me"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "This doesn't help"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "The bus is always late"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "Why is the bus so slow?"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "This app is bad"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "Kamu tak guna"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "Jawapan salah"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "Bas selalu lambat"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "Kenapa bas lambat sangat?"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "你真笨"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "答错了"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "这个不对"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "巴士老是迟到"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "为什么巴士这么慢？"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "不好用"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "bad"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "terrible"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "useless"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "stupid"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "slow"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "wrong"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "teruk"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "bodoh"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "tak guna"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "lambat"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "差"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "笨"
+  },
+  {
+    "kb_idx": 19,
+    "id": "complaint",
+    "text": "垃圾"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "How to get to KAB?"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "Bus to Kolej Aminuddin Baki?"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "Which bus goes to KAB hostel?"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "I want to go back to my hostel at KAB"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "Where is KAB?"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "Bas ke KAB?"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "Macam mana nak ke Kolej Aminuddin Baki?"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "Saya nak balik asrama KAB"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "怎么去 KAB 宿舍？"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "去 KAB 坐什么车？"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "KAB 在哪里？"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "我要回宿舍"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "回 KAB 怎么坐车？"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "kab"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "kolej aminuddin baki"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "hostel"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "asrama"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "宿舍"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "aminuddin"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "main hostel"
+  },
+  {
+    "kb_idx": 20,
+    "id": "hostel_kab",
+    "text": "kolej utama"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "How to get to KUO?"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "Bus to Kolej Ungku Omar?"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "Which bus goes to KUO?"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "Where is KUO hostel?"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "Bas ke KUO?"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "Macam mana nak ke Kolej Ungku Omar?"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "KUO kat mana?"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "去 KUO 坐什么车？"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "KUO 怎么去？"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "KUO 在哪里？"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "kuo"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "kolej ungku omar"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "ungku omar"
+  },
+  {
+    "kb_idx": 21,
+    "id": "hostel_kuo",
+    "text": "第二宿舍"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "How to get to KHAR?"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "Bus to Kolej Harun Aminurrashid?"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "Which bus goes to KHAR?"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "Where is KHAR?"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "Bas ke KHAR?"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "Macam mana nak ke Kolej Harun?"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "KHAR kat mana?"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "去 KHAR 坐什么车？"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "KHAR 怎么去？"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "KHAR 在哪里？"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "khar"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "kolej harun"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "haruan"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "harun aminurrashid"
+  },
+  {
+    "kb_idx": 22,
+    "id": "hostel_khar",
+    "text": "第三宿舍"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "Where is the East Gate?"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "Bus to Pintu Timur?"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "How to get to the main gate?"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "Which stop is near the campus entrance?"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "Bas ke Pintu Timur?"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "Di mana pintu masuk kampus?"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "Hentian mana dekat pintu masuk?"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "东门在哪？"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "怎么去校门口？"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "校园入口在哪个站？"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "去大门口坐什么车？"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "gate"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "pintu"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "east"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "timur"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "entrance"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "exit"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "大门"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "东门"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "校门"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "出口"
+  },
+  {
+    "kb_idx": 23,
+    "id": "east_gate",
+    "text": "入口"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "How do I use this app?"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "Where can I download the app?"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "Is there a mobile app?"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "How to install SmartBus?"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "What features does the app have?"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "Macam mana nak guna app ini?"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "Boleh muat turun app tak?"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "App ada kat mana?"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "这个应用怎么用？"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "在哪里下载这个应用？"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "有手机版吗？"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "SmartBus 怎么安装？"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "app"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "application"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "download"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "install"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "use"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "aplikasi"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "muat turun"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "应用"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "下载"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "安装"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "怎么用"
+  },
+  {
+    "kb_idx": 24,
+    "id": "app_usage",
+    "text": "使用"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "There's an emergency on the bus!"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "Bus accident, what do I do?"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "Campus security number?"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "Emergency contact?"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "I need help urgently"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "Who do I call in an emergency?"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "Kecemasan! Siapa nak hubungi?"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "Nombor keselamatan kampus?"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "Ada kemalangan bas"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "紧急情况怎么办？"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "校园安全电话是多少？"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "巴士出事故了"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "紧急联系方式？"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "emergency"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "accident"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "danger"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "security"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "kecemasan"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "kemalangan"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "bahaya"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "keselamatan"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "紧急"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "事故"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "危险"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "安全"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "报警"
+  },
+  {
+    "kb_idx": 25,
+    "id": "emergency",
+    "text": "help me"
+  }
+]

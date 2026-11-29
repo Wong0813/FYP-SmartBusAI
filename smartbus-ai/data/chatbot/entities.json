@@ -1,0 +1,41 @@
+{
+  "stops": {
+    "KAB":   ["kab", "kolej aminuddin baki", "aminuddin baki", "asrama kab", "kolej ab"],
+    "PT":    ["pt", "pusat tuisyen", "tuition centre", "tuisyen", "pusat tuition"],
+    "SS":    ["ss", "stadium sultan", "stadium", "sukan", "stadium sultan azlan shah"],
+    "KA":    ["ka", "kolej aman", "aman", "kolej aman shah"],
+    "DKP":   ["dkp", "dewan kebudayaan", "dewan", "kebudayaan", "dewan kebudayaan perak"],
+    "PKR":   ["pkr", "pusat kesihatan", "klinik", "kesihatan", "health centre", "health center"],
+    "FM":    ["fm", "fakulti muzik", "muzik", "music faculty", "fakulti seni muzik"],
+    "KK":    ["kk", "kolej kediaman", "kediaman"],
+    "KHAR":  ["khar", "kolej haruan", "haruan"],
+    "KUO":   ["kuo", "kolej ungku omar", "ungku omar"],
+    "FPE":   ["fpe", "fakulti pendidikan", "pendidikan", "education faculty"],
+    "FSMT":  ["fsmt", "fakulti sains", "sains", "science faculty"],
+    "FSKPM": ["fskpm", "fakulti sains kemanusiaan", "kemanusiaan", "humanity"],
+    "FSKTM": ["fsktm", "fakulti sains komputer", "komputer", "computer science", "it faculty"],
+    "PP":    ["pp", "pusat pentadbiran", "pentadbiran", "admin centre"],
+    "PSS":   ["pss", "perpustakaan", "library", "图书馆", "perpustakaan sultan"]
+  },
+  "routes": {
+    "Laluan 1":  ["laluan 1", "route 1", "路线1", "l1", "laluan satu"],
+    "Laluan 2":  ["laluan 2", "route 2", "路线2", "l2", "laluan dua"],
+    "Laluan 3":  ["laluan 3", "route 3", "路线3", "l3", "laluan tiga"],
+    "Laluan 4":  ["laluan 4", "route 4", "路线4", "l4", "laluan empat"],
+    "Laluan 5":  ["laluan 5", "route 5", "路线5", "l5", "laluan lima"],
+    "Laluan 6":  ["laluan 6", "route 6", "路线6", "l6", "laluan enam"],
+    "Laluan 7":  ["laluan 7", "route 7", "路线7", "l7", "laluan tujuh"],
+    "Laluan 8":  ["laluan 8", "route 8", "路线8", "l8", "laluan lapan"],
+    "Shuttle Campus": ["shuttle", "campus shuttle", "穿梭巴士", "bas shuttle"]
+  },
+  "time_references": {
+    "morning":   ["pagi", "morning", "早上", "am"],
+    "afternoon": ["petang", "afternoon", "下午", "tengahari", "pm"],
+    "evening":   ["malam", "evening", "晚上", "night"],
+    "now":       ["sekarang", "now", "现在", "skrg"],
+    "today":     ["hari ini", "today", "今天"],
+    "tomorrow":  ["esok", "tomorrow", "明天"],
+    "saturday":  ["sabtu", "saturday", "周六", "星期六"],
+    "sunday":    ["ahad", "sunday", "周日", "星期日"]
+  }
+}

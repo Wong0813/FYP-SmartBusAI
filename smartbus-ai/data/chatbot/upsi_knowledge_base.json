@@ -1,0 +1,764 @@
+[
+  {
+    "id": "schedule_frequency",
+    "category": "timetable",
+    "keywords": [
+      "frequency", "interval", "how often", "bila", "berapa kerap", "selang masa",
+      "多久一趟", "几分钟一班", "间隔", "频率", "发车时间", "kekerapan"
+    ],
+    "queries": [
+      "How often do the buses run?",
+      "What is the bus frequency?",
+      "How frequent is the bus service?",
+      "How many minutes between each bus?",
+      "What's the gap between buses?",
+      "Do buses come every 30 minutes?",
+      "Berapa kerap bas beroperasi?",
+      "Berapa minit sekali bas jalan?",
+      "Selang masa bas berapa lama?",
+      "Kekerapan bas UPSI macam mana?",
+      "巴士多久来一趟？",
+      "几分钟有一班巴士？",
+      "平时和周末发车时间一样吗？",
+      "巴士间隔多少分钟？",
+      "发车频率是什么？",
+      "巴士多久一班？",
+      "每隔多久有一趟车？"
+    ],
+    "answer_en": "🚌 **UPSI Bus Frequency**:\n• **Weekdays (Mon-Fri)**: Every 30 minutes (07:00 AM - 10:00 PM).\n• **Weekends (Sat-Sun)**: Every 60 minutes (08:00 AM - 08:00 PM).\n• Campus Shuttle loops continuously throughout the day.",
+    "answer_ms": "🚌 **Kekerapan Bas UPSI**:\n• **Hari Bekerja (Isnin-Jumaat)**: Setiap 30 minit (07:00 pagi - 10:00 malam).\n• **Hujung Minggu (Sabtu-Ahad)**: Setiap 60 minit (08:00 pagi - 08:00 malam).\n• Shuttle Kampus beroperasi secara pusingan sepanjang hari.",
+    "answer_zh": "🚌 **UPSI 巴士班次频率**：\n• **周一至周五（平日）**：每 30 分钟一班（早 07:00 - 晚 22:00）。\n• **周六与周日（周末）**：每 60 分钟一班（早 08:00 - 晚 20:00）。\n• 校区穿梭巴士（Shuttle Campus）全天循环运行。"
+  },
+  {
+    "id": "operating_hours",
+    "category": "timetable",
+    "keywords": [
+      "operating hours", "first bus", "last bus", "time", "pukul berapa",
+      "waktu operasi", "bas pertama", "bas terakhir", "几点开始", "首班车",
+      "末班车", "运营时间", "operation time", "开门", "收工"
+    ],
+    "queries": [
+      "What are the bus operating hours?",
+      "When is the first and last bus?",
+      "What time does the first bus start?",
+      "When does the last bus leave?",
+      "Until what time do buses operate?",
+      "Are buses running now?",
+      "Is the bus service still running at 9pm?",
+      "Pukul berapa bas mula dan tamat?",
+      "Waktu operasi bas UPSI?",
+      "Bas pertama pukul berapa?",
+      "Bas terakhir pukul berapa?",
+      "Adakah bas masih jalan sekarang?",
+      "巴士几点开始几点结束？",
+      "首班车和末班车是什么时候？",
+      "巴士运营时间是几点到几点？",
+      "现在还有巴士吗？",
+      "晚上九点还有巴士吗？",
+      "最后一班车几点？"
+    ],
+    "answer_en": "⏰ **UPSI Transit Operating Hours**:\n• **Weekdays**: 07:00 AM until 10:00 PM (Laluan 1 to 8 + Shuttles).\n• **Weekends**: 08:00 AM until 08:00 PM (Laluan 9 to 18).\nNight services are available on key routes connecting KAB and Scholar Suites.",
+    "answer_ms": "⏰ **Waktu Operasi Bas UPSI**:\n• **Hari Bekerja**: 07:00 pagi hingga 10:00 malam (Laluan 1-8 + Shuttle).\n• **Hujung Minggu**: 08:00 pagi hingga 08:00 malam (Laluan 9-18).\nPerkhidmatan malam disediakan untuk laluan utama antara KAB dan Scholar Suites.",
+    "answer_zh": "⏰ **UPSI 巴士运营时间表**：\n• **平日（周一至周五）**：早 07:00 至 晚 22:00（Laluan 1 ~ 8 及校区穿梭巴士）。\n• **周末（周六至周日）**：早 08:00 至 晚 20:00（Laluan 9 ~ 18）。\n核心宿舍区（KAB / KUO / Scholar Suites）设有晚间自习接驳服务。"
+  },
+  {
+    "id": "library_stop",
+    "category": "landmark",
+    "keywords": [
+      "library", "perpustakaan", "tuanku bainun", "pss", "buku", "pinjam buku",
+      "图书馆", "还书", "自习室", "去图书馆", "借书", "study", "revision"
+    ],
+    "queries": [
+      "Which bus goes to the library?",
+      "How to go to Perpustakaan Tuanku Bainun?",
+      "How do I get to the library from my hostel?",
+      "What bus should I take to the library?",
+      "Where is the main library?",
+      "I want to go study at the library",
+      "Bus to library please",
+      "Bas mana pergi perpustakaan?",
+      "Macam mana nak pergi perpustakaan?",
+      "Saya nak pergi perpustakaan",
+      "Hentian perpustakaan yang mana?",
+      "去图书馆要坐哪趟车？",
+      "哪个站是图书馆？",
+      "去图书馆借书怎么去",
+      "我要去图书馆自习",
+      "图书馆在哪里？怎么去？",
+      "从宿舍去图书馆坐什么车？"
+    ],
+    "answer_en": "📚 **Library Access (Perpustakaan Tuanku Bainun)**:\n• Stop Code: **PSS**.\n• Service Routes: **Laluan 4** and **Shuttle Campus** stop directly in front of the main library.\n• Average ride time from KAB: ~8 minutes.",
+    "answer_ms": "📚 **Perpustakaan Tuanku Bainun (PSS)**:\n• Kod Hentian: **PSS**.\n• Laluan: **Laluan 4** dan **Shuttle Kampus** berhenti tepat di hadapan perpustakaan utama.\n• Masa perjalanan dari KAB: ~8 minit.",
+    "answer_zh": "📚 **大学主图书馆（Perpustakaan Tuanku Bainun）**：\n• 停靠站点代码：**PSS**。\n• 推荐路线：乘搭 **Laluan 4** 或 **校区穿梭巴士（Shuttle Campus）**，直达图书馆主楼前。\n• 从 KAB 宿舍发车约 8 分钟即可到达。"
+  },
+  {
+    "id": "stadium_sports",
+    "category": "landmark",
+    "keywords": [
+      "stadium", "sports", "scholar suites", "ss", "padang", "kolam renang",
+      "sukan", "操场", "体育馆", "大操场", "游泳池", "健身房", "gym", "exercise"
+    ],
+    "queries": [
+      "Which bus goes to the stadium?",
+      "How to reach Scholar Suites or Sports Center?",
+      "I want to go to the gym",
+      "Bus to sports complex",
+      "How to get to Scholar Suites?",
+      "Where is the swimming pool?",
+      "Take me to the stadium",
+      "Bas mana pergi stadium atau Scholar Suites?",
+      "Macam mana nak ke pusat sukan?",
+      "Saya nak pergi Scholar Suites",
+      "Bas ke stadium naik apa?",
+      "去操场坐什么车？",
+      "去体育馆怎么走？",
+      "去 Scholar Suites 怎么走？",
+      "我要去运动场",
+      "游泳池在哪个站？",
+      "怎么去大操场？"
+    ],
+    "answer_en": "🏟️ **Scholar Suites & Sports Center (SS)**:\n• Stop Code: **SS** (Scholar Suites / Sports Stadium).\n• Service Routes: **Laluan 1**, **Laluan 3**, **Laluan 6**, and **Shuttle Campus**.\n• Bus every 30 min on weekdays.",
+    "answer_ms": "🏟️ **Scholar Suites & Stadium Sukan (SS)**:\n• Kod Hentian: **SS**.\n• Laluan: **Laluan 1**, **Laluan 3**, **Laluan 6**, dan **Shuttle Kampus**.\n• Bas beroperasi setiap 30 minit pada hari biasa.",
+    "answer_zh": "🏟️ **Scholar Suites 与体育中心（大操场）**：\n• 停靠站点代码：**SS**。\n• 经停路线：**Laluan 1**、**Laluan 3**、**Laluan 6** 以及 **校区穿梭巴士（Shuttle Campus）** 均设站停靠。\n• 平日每 30 分钟一班，发车频密。"
+  },
+  {
+    "id": "health_clinic",
+    "category": "landmark",
+    "keywords": [
+      "clinic", "hospital", "health center", "klinik", "pusat kesihatan",
+      "pkr", "sakit", "doktor", "校医院", "医务室", "诊所", "生病", "看医生",
+      "sick", "doctor", "medical", "unwell"
+    ],
+    "queries": [
+      "How do I get to the student clinic?",
+      "Which bus goes to Pusat Kesihatan Pelajar?",
+      "I'm not feeling well, where is the clinic?",
+      "Bus to the health center",
+      "Where can I see a doctor on campus?",
+      "I need to go to the medical center",
+      "Is there a clinic on campus?",
+      "Bas apa pergi ke klinik UPSI?",
+      "Saya tak sihat, klinik dekat mana?",
+      "Macam mana nak ke pusat kesihatan?",
+      "Di mana klinik pelajar?",
+      "去校医院怎么坐车？",
+      "生病看医生在哪个站下？",
+      "我不舒服，诊所在哪里？",
+      "校园里有诊所吗？",
+      "怎么去医务室？"
+    ],
+    "answer_en": "🏥 **Student Health Center (Pusat Kesihatan Pelajar - PKR)**:\n• Stop Code: **PKR**.\n• Service Routes: **Laluan 2** and **Shuttle Campus** stop directly at the clinic.\n• If urgent, contact UPSI Emergency Line or Campus Security.",
+    "answer_ms": "🏥 **Pusat Kesihatan Pelajar (PKR)**:\n• Kod Hentian: **PKR**.\n• Laluan: **Laluan 2** dan **Shuttle Kampus** berhenti terus di hadapan klinik pelajar.\n• Untuk kecemasan perubatan, hubungi Keselamatan Kampus.",
+    "answer_zh": "🏥 **校医院 / 学生健康中心（Pusat Kesihatan Pelajar - PKR）**：\n• 停靠站点代码：**PKR**。\n• 直达路线：乘搭 **Laluan 2** 或 **校区穿梭巴士（Shuttle Campus）**，在 PKR 站下车即到医务楼门口。\n• 如有紧急健康状况，请同时联系校区保卫处或紧急救援。"
+  },
+  {
+    "id": "academic_complex",
+    "category": "landmark",
+    "keywords": [
+      "academic", "class", "lecture", "dkp", "ka", "kuliah", "dewan kuliah",
+      "kelas", "dewan", "教学楼", "上课", "阶梯教室", "学术楼", "大礼堂",
+      "classroom", "tutorial"
+    ],
+    "queries": [
+      "Which bus goes to lecture hall DKP or KA?",
+      "How to go to class in Kompleks Akademik?",
+      "I have a lecture at DKP, which bus?",
+      "Bus to the academic building",
+      "How to get to class?",
+      "Which stop for the lecture hall?",
+      "I need to go to my tutorial class",
+      "Bas ke Dewan Kuliah Pusat DKP?",
+      "Macam mana nak ke Kompleks Akademik?",
+      "Saya ada kelas kat DKP",
+      "Hentian mana untuk dewan kuliah?",
+      "去 DKP 大讲堂坐什么车？",
+      "去上课在哪个站下？",
+      "教学楼怎么去？",
+      "我有课在学术楼，坐什么车？",
+      "去教室怎么坐巴士？"
+    ],
+    "answer_en": "🎓 **Academic Complexes (KA & DKP)**:\n• **KA**: Kompleks Akademik (Faculty classrooms).\n• **DKP**: Dewan Kuliah Pusat (Central Lecture Theatres).\n• Service Routes: **Laluan 1**, **Laluan 4**, and **Shuttle Campus** link all dorms to KA & DKP directly.",
+    "answer_ms": "🎓 **Kompleks Akademik (KA & DKP)**:\n• **KA**: Kompleks Akademik.\n• **DKP**: Dewan Kuliah Pusat.\n• Laluan: **Laluan 1**, **Laluan 4**, dan **Shuttle Kampus** menghubungkan semua kolej kediaman terus ke KA & DKP.",
+    "answer_zh": "🎓 **主要教学楼与阶梯教室（KA & DKP）**：\n• **KA**：Kompleks Akademik（学术综合楼）。\n• **DKP**：Dewan Kuliah Pusat（中央阶梯大讲堂）。\n• 直达路线：**Laluan 1**、**Laluan 4** 以及 **校区穿梭巴士** 从各大宿舍直达 KA 与 DKP。"
+  },
+  {
+    "id": "rain_traffic",
+    "category": "weather",
+    "keywords": [
+      "rain", "weather", "heavy rain", "storm", "hujan", "lebat", "ribut",
+      "cuaca", "下雨", "暴雨", "堵车", "天气", "迟到", "delay", "late",
+      "umbrella", "wet"
+    ],
+    "queries": [
+      "Does rain cause bus delay?",
+      "What happens if it rains heavily?",
+      "Will the bus be late because of rain?",
+      "Is the bus delayed due to weather?",
+      "Should I leave early when it's raining?",
+      "Do I need an umbrella at the bus stop?",
+      "Bus delay because of weather?",
+      "Adakah bas lambat jika hujan lebat?",
+      "Kalau hujan bas delay tak?",
+      "Hujan lebat bas masih jalan?",
+      "Cuaca buruk bas beroperasi?",
+      "下雨天巴士会慢吗？",
+      "下大雨对到站时间有什么影响？",
+      "下雨巴士会延迟吗？",
+      "天气不好巴士还来吗？",
+      "暴雨天怎么办？",
+      "雨天出行建议"
+    ],
+    "answer_en": "🌧️ **Weather Impact on Transit**:\n• In Tanjung Malim afternoon tropical downpours, buses adjust speeds by ~15-20% for passenger safety.\n• The AI ETA model automatically applies weather adjustments.\n• Advice: Arrive at covered bus shelters ~5-8 minutes earlier.",
+    "answer_ms": "🌧️ **Kesan Cuaca Hujan**:\n• Apabila hujan lebat di Tanjung Malim, kelajuan bas dikurangkan ~15-20% demi keselamatan.\n• Model AI ETA menyesuaikan anggaran masa secara automatik.\n• Nasihat: Sila tunggu di pondok hentian berbumbung ~5-8 minit lebih awal.",
+    "answer_zh": "🌧️ **暴雨与天气影响说明**：\n• 丹绒马林午后易遇热带雷暴雨，为保证行驶安全，司机车速通常会降低 15%~20%。\n• 本 App 的 AI 预测模型已自动融入气象缓冲系数。\n• 建议：下雨天请提前 5~8 分钟前往带顶棚的候车亭等待。"
+  },
+  {
+    "id": "driver_contact",
+    "category": "driver",
+    "keywords": [
+      "driver", "phone", "call", "contact", "pemandu", "nombor telefon",
+      "hubungi", "telefon", "司机", "电话", "联系方式", "打给司机",
+      "失物招领", "落东西", "lost item", "left something"
+    ],
+    "queries": [
+      "How can I contact the bus driver?",
+      "Where to see driver phone number?",
+      "I left my bag on the bus, who do I call?",
+      "Can I call the bus driver?",
+      "Driver's phone number?",
+      "I lost something on the bus",
+      "How to reach the driver of Laluan 3?",
+      "Contact number for bus driver",
+      "Bagaimana cara menghubungi pemandu bas?",
+      "Nombor telefon pemandu?",
+      "Saya tertinggal beg dalam bas",
+      "Boleh hubungi pemandu bas tak?",
+      "怎么联系巴士司机？",
+      "可以打电话给司机吗？",
+      "东西落在车上怎么办？",
+      "司机电话号码多少？",
+      "我的东西忘在巴士上了"
+    ],
+    "answer_en": "📞 **Driver Contact & Lost Items**:\n• Open the **Bus & Schedules** tab in the side menu.\n• Tap on any route card to view the assigned driver's name and direct mobile number.\n• Tap the **【📞 Call】** button to dial the driver directly if you left personal items on board.",
+    "answer_ms": "📞 **Hubungi Pemandu & Barang Cicir**:\n• Buka tab **Bus & Schedules** dalam menu sisi.\n• Tekan mana-mana kad bas untuk melihat nama dan nombor telefon rasmi pemandu.\n• Tekan butang **【📞 Call】** untuk terus membuat panggilan jika barang anda tertinggal dalam bas.",
+    "answer_zh": "📞 **司机联系方式与失物寻回**：\n• 打开侧边栏菜单中的 **Bus & Schedules** 页面。\n• 点击任意巴士卡片，即可查看该路线司机的**真实姓名**与**手机号码**。\n• 点击卡片内的 **【📞 Call】** 按钮可直接一键呼叫司机！"
+  },
+  {
+    "id": "greeting",
+    "category": "general",
+    "keywords": [
+      "hello", "hi", "hey", "good morning", "hai", "selamat pagi",
+      "assalamualaikum", "salam", "你好", "哈喽", "早上好", "在吗",
+      "yo", "sup", "howdy"
+    ],
+    "queries": [
+      "Hello",
+      "Hi",
+      "Hey there",
+      "Good morning",
+      "Good afternoon",
+      "Good evening",
+      "Yo what's up",
+      "Hai",
+      "Helo",
+      "Selamat pagi",
+      "Selamat petang",
+      "Assalamualaikum",
+      "Salam",
+      "你好",
+      "哈喽",
+      "嗨",
+      "早上好",
+      "在吗",
+      "你在吗"
+    ],
+    "answer_en": "Hello! 👋 I am your UPSI SmartBus AI Assistant. Ask me anything about bus routes, schedules, stops, or live arrival times!",
+    "answer_ms": "Hai! 👋 Saya Pembantu Pintar UPSI SmartBus. Tanya saya apa-apa soalan mengenai jadual bas, laluan, atau masa ketibaan kampus!",
+    "answer_zh": "你好！👋 我是 UPSI SmartBus 智能助手。你可以向我咨询任何校园巴士路线、首末班时间、各站点乘车指引或到站倒计时！"
+  },
+  {
+    "id": "fare_cost",
+    "category": "fare",
+    "keywords": [
+      "fare", "ticket", "cost", "free", "bayar", "tiket", "tambang",
+      "percuma", "多少钱", "免费", "车费", "车票", "要钱吗", "收费",
+      "price", "charge", "pay"
+    ],
+    "queries": [
+      "Is the campus bus free?",
+      "How much is the bus fare?",
+      "Do I need to pay for the bus?",
+      "Is it free to ride?",
+      "How much does it cost?",
+      "Do I need a ticket?",
+      "Is there any charge for the bus?",
+      "Free bus?",
+      "Adakah bas kampus ini percuma?",
+      "Berapa tambang bas?",
+      "Kena bayar ke naik bas?",
+      "Bas percuma ke?",
+      "Ada tiket tak?",
+      "校园巴士要钱吗？",
+      "坐巴士多少钱？",
+      "坐车要不要钱",
+      "巴士是免费的吗",
+      "需要买票吗？"
+    ],
+    "answer_en": "🎟️ **Bus Fare**: UPSI Campus Transit buses are **100% FREE** for all registered UPSI students and university staff. Just hop on at any designated campus bus stop!",
+    "answer_ms": "🎟️ **Tambang Bas**: Perkhidmatan bas kampus UPSI adalah **100% PERCUMA** untuk semua pelajar dan staf UPSI yang berdaftar. Naik terus di mana-mana hentian rasmi!",
+    "answer_zh": "🎟️ **乘车费用**：UPSI 校园内所有运营巴士对本校注册学生和教职工 **100% 免费**！无需购票或刷卡，在任意校内指定站点候车直接上车即可。"
+  },
+  {
+    "id": "next_bus_eta",
+    "category": "eta",
+    "keywords": [
+      "next bus", "when", "arriving", "eta", "coming", "seterusnya",
+      "sampai", "tiba", "下一班", "到站", "几点", "还有多久", "多久到"
+    ],
+    "queries": [
+      "When is the next bus?",
+      "Next bus please",
+      "When is the bus coming?",
+      "How long until the next bus arrives?",
+      "Bus ETA?",
+      "When will the bus come?",
+      "Is the bus coming soon?",
+      "How many more minutes?",
+      "Bila bas seterusnya?",
+      "Berapa lama lagi bas sampai?",
+      "Bas bila nak sampai?",
+      "Berapa minit lagi?",
+      "Bas dah sampai belum?",
+      "下一班巴士什么时候来？",
+      "巴士还有多久到？",
+      "巴士几分钟到？",
+      "巴士到了没有？",
+      "下一班车什么时候到？",
+      "车来了吗？"
+    ],
+    "answer_en": "⏱️ The nearest operating bus is approximately **5-10 minutes** away. Check the **Live Map** for real-time GPS tracking of all active buses!\n\n💡 Tip: Tap the AI Route Finder button on the map to get personalized ETA predictions.",
+    "answer_ms": "⏱️ Bas terdekat dijangka tiba dalam **5-10 minit**. Sila rujuk **Peta Langsung** untuk pengesanan GPS masa nyata!\n\n💡 Tip: Tekan butang AI Route Finder di peta untuk anggaran ketibaan yang tepat.",
+    "answer_zh": "⏱️ 最近的巴士预计 **5-10 分钟**内到站。请查看**实时地图**上的 GPS 追踪！\n\n💡 小贴士：点击地图上的 AI Route Finder 按钮获取个性化到站预测。"
+  },
+  {
+    "id": "bus_status_tracking",
+    "category": "tracking",
+    "keywords": [
+      "where", "location", "track", "position", "status", "kat mana",
+      "di mana", "在哪", "位置", "追踪", "GPS", "live", "real-time"
+    ],
+    "queries": [
+      "Where is the bus now?",
+      "Can I track the bus?",
+      "What's the current location of the bus?",
+      "Is there live tracking?",
+      "Bus GPS location?",
+      "Where is Laluan 1 now?",
+      "Show me bus location",
+      "How do I track the bus in real time?",
+      "Bas kat mana sekarang?",
+      "Di mana bas sekarang?",
+      "Boleh track bas tak?",
+      "Lokasi bas masa sekarang?",
+      "巴士现在在哪？",
+      "可以追踪巴士位置吗？",
+      "巴士的实时位置在哪看？",
+      "怎么看巴士在哪里？",
+      "路线1的巴士在哪？"
+    ],
+    "answer_en": "📍 **Live Bus Tracking**:\n• Open the **Home Map** to see all active buses as green dots with real-time GPS positions.\n• Each bus shows its current speed, route name, and direction.\n• The map auto-refreshes every few seconds for accurate tracking.",
+    "answer_ms": "📍 **Pengesanan Bas Langsung**:\n• Buka **Peta Utama** untuk melihat semua bas aktif sebagai titik hijau dengan lokasi GPS masa nyata.\n• Setiap bas menunjukkan kelajuan, nama laluan, dan arah perjalanan.\n• Peta dikemas kini secara automatik setiap beberapa saat.",
+    "answer_zh": "📍 **巴士实时追踪**：\n• 打开**主地图**即可看到所有运行中的巴士（绿色圆点 + GPS 实时位置）。\n• 每辆巴士显示当前速度、所属路线名和行驶方向。\n• 地图每隔几秒自动刷新，精准追踪。"
+  },
+  {
+    "id": "crowd_query",
+    "category": "crowd",
+    "keywords": [
+      "crowded", "busy", "people", "packed", "full", "ramai", "sesak",
+      "penuh", "人多", "拥挤", "挤", "满", "passenger", "ridership"
+    ],
+    "queries": [
+      "Is the bus crowded right now?",
+      "How crowded is it?",
+      "Is it busy at KAB stop?",
+      "Are there many people waiting?",
+      "Is the bus full?",
+      "How many passengers on the bus?",
+      "Is it packed?",
+      "Bas ramai tak sekarang?",
+      "Sesak tak bas?",
+      "Ramai orang kat hentian?",
+      "Bas penuh tak?",
+      "现在巴士挤不挤？",
+      "人多不多？",
+      "车上人多吗？",
+      "站台人多吗？",
+      "巴士满了吗？"
+    ],
+    "answer_en": "👥 **Ridership Status**: Passenger density is currently **normal/moderate**. Buses are running smoothly.\n\n💡 Tip: Peak hours are typically 08:00-09:00 (morning classes) and 17:00-18:00 (evening rush). Outside these hours, buses are less crowded.",
+    "answer_ms": "👥 **Kepadatan Penumpang**: Tahap kepadatan sederhana pada masa ini. Bas beroperasi lancar.\n\n💡 Tip: Waktu puncak biasanya 08:00-09:00 (kelas pagi) dan 17:00-18:00 (waktu petang). Di luar waktu ini, bas kurang sesak.",
+    "answer_zh": "👥 **客流评估**：当前时段客流量处于**正常/中等**水平，巴士运营顺畅。\n\n💡 小贴士：高峰时段通常在 08:00-09:00（早课）和 17:00-18:00（晚高峰），避开高峰时段车上更宽敞。"
+  },
+  {
+    "id": "bot_identity",
+    "category": "general",
+    "keywords": [
+      "who are you", "what are you", "your name", "introduce yourself",
+      "siapa kamu", "apa kamu", "你是谁", "你叫什么", "自我介绍",
+      "what can you do", "features", "能做什么", "功能"
+    ],
+    "queries": [
+      "Who are you?",
+      "What are you?",
+      "What's your name?",
+      "Tell me about yourself",
+      "What can you do?",
+      "What are your features?",
+      "Are you a real person?",
+      "Are you AI?",
+      "Siapa kamu?",
+      "Apa yang kamu boleh buat?",
+      "Kamu ni siapa?",
+      "Kamu robot ke?",
+      "你是谁呀？",
+      "你叫什么名字？",
+      "你能做什么？",
+      "你是AI吗？",
+      "你有什么功能？",
+      "介绍一下你自己"
+    ],
+    "answer_en": "🤖 I am the **UPSI SmartBus AI Assistant**! I can help you with:\n• 🚌 **Bus schedules** — Weekday & weekend timetables\n• 🗺️ **Route planning** — How to get from A to B on campus\n• ⏱️ **Live ETA** — Real-time bus arrival predictions\n• 📍 **Stop info** — Directions to campus landmarks\n• 📞 **Driver contact** — Call the driver if you left something\n• 🌧️ **Weather alerts** — Rain delay notifications\n\nJust ask me anything about UPSI campus buses!",
+    "answer_ms": "🤖 Saya ialah **Pembantu Pintar UPSI SmartBus**! Saya boleh membantu anda dengan:\n• 🚌 **Jadual bas** — Jadual hari bekerja & hujung minggu\n• 🗺️ **Perancangan laluan** — Cara pergi dari A ke B dalam kampus\n• ⏱️ **ETA langsung** — Anggaran ketibaan masa nyata\n• 📍 **Maklumat hentian** — Arah ke mercu tanda kampus\n• 📞 **Hubungi pemandu** — Panggil pemandu jika barang tertinggal\n• 🌧️ **Amaran cuaca** — Notifikasi kelewatan akibat hujan\n\nTanya saya apa sahaja tentang bas kampus UPSI!",
+    "answer_zh": "🤖 我是 **UPSI SmartBus 智能助手**！我可以帮你：\n• 🚌 **巴士时刻表** — 平日和周末班次时间\n• 🗺️ **路线规划** — 校园内从 A 到 B 怎么坐车\n• ⏱️ **实时到站** — AI 预测巴士到达时间\n• 📍 **站点指引** — 去图书馆、教学楼、诊所等\n• 📞 **联系司机** — 东西落在车上可以直接打电话\n• 🌧️ **天气提醒** — 下雨延迟预警\n\n有什么校园巴士问题尽管问我！"
+  },
+  {
+    "id": "goodbye",
+    "category": "general",
+    "keywords": [
+      "bye", "goodbye", "see you", "later", "selamat tinggal", "jumpa lagi",
+      "bye bye", "再见", "拜拜", "下次见", "走了", "88"
+    ],
+    "queries": [
+      "Bye",
+      "Goodbye",
+      "See you later",
+      "Bye bye",
+      "Gotta go",
+      "Talk to you later",
+      "See ya",
+      "Bye bye, thank you",
+      "Selamat tinggal",
+      "Jumpa lagi",
+      "Bye",
+      "Dah, terima kasih",
+      "再见",
+      "拜拜",
+      "88",
+      "下次见",
+      "我走了",
+      "好的拜拜"
+    ],
+    "answer_en": "Goodbye! 👋 Have a great day on campus. Remember, I'm always here if you need help with buses! 🚌",
+    "answer_ms": "Selamat tinggal! 👋 Semoga hari anda menyeronokkan di kampus. Ingat, saya sentiasa ada jika anda perlukan bantuan bas! 🚌",
+    "answer_zh": "再见！👋 祝你在校园度过愉快的一天。需要查巴士信息随时来找我！🚌"
+  },
+  {
+    "id": "thanks",
+    "category": "general",
+    "keywords": [
+      "thank", "thanks", "terima kasih", "tq", "谢谢", "多谢", "感谢",
+      "appreciated", "helpful", "thx", "tenkiu"
+    ],
+    "queries": [
+      "Thank you",
+      "Thanks!",
+      "Thank you so much",
+      "Thanks a lot",
+      "Thx",
+      "That was helpful",
+      "I appreciate it",
+      "Thanks for the help",
+      "Terima kasih",
+      "TQ",
+      "Tenkiu",
+      "Terima kasih banyak",
+      "谢谢",
+      "多谢",
+      "谢谢你",
+      "感谢帮忙",
+      "好的谢谢",
+      "太感谢了"
+    ],
+    "answer_en": "You're welcome! 😊 Wishing you a smooth and safe trip around UPSI campus! Feel free to ask anytime. 🚌",
+    "answer_ms": "Sama-sama! 😊 Semoga perjalanan anda di kampus UPSI selamat dan lancar! Jangan segan bertanya lagi. 🚌",
+    "answer_zh": "不客气！😊 祝你在 UPSI 校园出行顺畅，有任何交通问题随时问我！🚌"
+  },
+  {
+    "id": "help_guide",
+    "category": "general",
+    "keywords": [
+      "help", "guide", "how to use", "bantuan", "tolong", "帮助",
+      "怎么用", "教程", "使用说明", "tutorial"
+    ],
+    "queries": [
+      "Help",
+      "How do I use this?",
+      "What can I ask?",
+      "I need help",
+      "How does this chatbot work?",
+      "Give me some examples",
+      "What should I type?",
+      "Tutorial please",
+      "Tolong",
+      "Bantuan",
+      "Macam mana nak guna?",
+      "Apa soalan boleh tanya?",
+      "帮助",
+      "怎么用这个聊天机器人？",
+      "我可以问什么？",
+      "教我怎么用",
+      "给我一些例子"
+    ],
+    "answer_en": "💡 **Quick Guide — What You Can Ask Me**:\n• 🚌 \"Next bus to KAB?\" — Check arrival times\n• 🗺️ \"How to go from KAB to library?\" — Get route directions\n• 📅 \"What's the bus schedule?\" — View timetables\n• 📍 \"Where is the clinic?\" — Find campus landmarks\n• 📞 \"Driver phone number?\" — Contact the bus driver\n• 🌧️ \"Will rain delay the bus?\" — Weather impact info\n• 🎟️ \"Is the bus free?\" — Fare information\n\nJust type naturally in English, Malay, or Chinese!",
+    "answer_ms": "💡 **Panduan Pantas — Apa Yang Boleh Ditanya**:\n• 🚌 \"Bas ke KAB pukul berapa?\" — Semak masa ketibaan\n• 🗺️ \"Dari KAB ke perpustakaan naik apa?\" — Panduan laluan\n• 📅 \"Jadual bas?\" — Lihat jadual waktu\n• 📍 \"Di mana klinik?\" — Cari mercu tanda kampus\n• 📞 \"Nombor telefon pemandu?\" — Hubungi pemandu\n• 🌧️ \"Hujan bas lambat tak?\" — Info kesan cuaca\n• 🎟️ \"Bas percuma ke?\" — Maklumat tambang\n\nTaip sahaja secara biasa dalam Bahasa Melayu, Inggeris, atau Cina!",
+    "answer_zh": "💡 **快速指南 — 你可以这样问我**：\n• 🚌 \"下一班去 KAB 几点？\" — 查看到站时间\n• 🗺️ \"从 KAB 去图书馆怎么走？\" — 路线指引\n• 📅 \"巴士时间表？\" — 查看班次时刻表\n• 📍 \"诊所在哪？\" — 校园地标导航\n• 📞 \"司机电话号码？\" — 联系巴士司机\n• 🌧️ \"下雨会迟到吗？\" — 天气影响提醒\n• 🎟️ \"坐巴士免费吗？\" — 费用信息\n\n用中文、英文或马来文直接打字就好！"
+  },
+  {
+    "id": "casual_chat_mood",
+    "category": "casual",
+    "keywords": [
+      "how are you", "what's up", "bored", "tired", "happy", "sad",
+      "apa khabar", "macam mana", "你好吗", "心情", "无聊", "开心"
+    ],
+    "queries": [
+      "How are you?",
+      "What's up?",
+      "How's it going?",
+      "Are you doing well?",
+      "I'm bored",
+      "I'm tired",
+      "Having a bad day",
+      "I'm happy today",
+      "How's your day?",
+      "Apa khabar?",
+      "Macam mana hari ni?",
+      "Kamu sihat?",
+      "Saya bosan",
+      "你好吗？",
+      "最近怎么样？",
+      "心情不好",
+      "好无聊啊",
+      "今天过得怎么样？"
+    ],
+    "answer_en": "I'm doing great, thanks for asking! 😊 I'm always ready to help you navigate the UPSI campus bus system. How can I help you today?",
+    "answer_ms": "Saya baik, terima kasih tanya! 😊 Saya sentiasa bersedia membantu anda dengan sistem bas kampus UPSI. Apa yang boleh saya bantu hari ini?",
+    "answer_zh": "我很好，谢谢关心！😊 我随时准备帮你查询 UPSI 校园巴士信息。今天需要我帮你什么？"
+  },
+  {
+    "id": "compliment",
+    "category": "casual",
+    "keywords": [
+      "good", "great", "awesome", "nice", "smart", "clever", "bagus",
+      "pandai", "hebat", "棒", "厉害", "好用", "聪明", "赞"
+    ],
+    "queries": [
+      "You're awesome!",
+      "Great job!",
+      "You're so helpful",
+      "Nice answer",
+      "You're smart",
+      "Good bot",
+      "This is really useful",
+      "I love this app",
+      "Bagus!",
+      "Pandai kamu",
+      "Hebat la",
+      "App ni best",
+      "你好棒！",
+      "太厉害了",
+      "好用！",
+      "你好聪明",
+      "真不错"
+    ],
+    "answer_en": "Thank you so much! 😄 I'm glad I could help. I'm always learning to serve UPSI students better. Feel free to ask me anything else! 🚌",
+    "answer_ms": "Terima kasih banyak! 😄 Saya gembira dapat membantu. Saya sentiasa belajar untuk melayani pelajar UPSI dengan lebih baik. Jangan segan bertanya lagi! 🚌",
+    "answer_zh": "谢谢夸奖！😄 很高兴能帮到你。我会一直努力变得更好，为 UPSI 同学服务。有什么问题继续问我！🚌"
+  },
+  {
+    "id": "complaint",
+    "category": "casual",
+    "keywords": [
+      "bad", "terrible", "useless", "stupid", "slow", "wrong", "teruk",
+      "bodoh", "tak guna", "lambat", "差", "笨", "不好用", "垃圾"
+    ],
+    "queries": [
+      "You're useless",
+      "That's wrong",
+      "Bad answer",
+      "You don't understand me",
+      "This doesn't help",
+      "The bus is always late",
+      "Why is the bus so slow?",
+      "This app is bad",
+      "Kamu tak guna",
+      "Jawapan salah",
+      "Bas selalu lambat",
+      "Kenapa bas lambat sangat?",
+      "你真笨",
+      "答错了",
+      "这个不对",
+      "巴士老是迟到",
+      "为什么巴士这么慢？",
+      "不好用"
+    ],
+    "answer_en": "I'm sorry to hear that! 😔 I'm still learning and improving. If I gave an incorrect answer, please try rephrasing your question. For bus delays, you can check the **Live Map** for real-time updates. Your feedback helps me get better! 💪",
+    "answer_ms": "Maaf ya! 😔 Saya masih belajar dan memperbaiki diri. Jika jawapan saya salah, sila cuba tanya dengan cara lain. Untuk kelewatan bas, sila semak **Peta Langsung** untuk kemas kini masa nyata. Maklum balas anda membantu saya bertambah baik! 💪",
+    "answer_zh": "抱歉给你带来不好的体验！😔 我还在不断学习进步中。如果回答不对，请试着换个方式提问。关于巴士迟到，可以查看**实时地图**了解最新状态。你的反馈会帮助我变得更好！💪"
+  },
+  {
+    "id": "hostel_kab",
+    "category": "landmark",
+    "keywords": [
+      "kab", "kolej aminuddin baki", "hostel", "asrama", "宿舍",
+      "aminuddin", "main hostel", "kolej utama"
+    ],
+    "queries": [
+      "How to get to KAB?",
+      "Bus to Kolej Aminuddin Baki?",
+      "Which bus goes to KAB hostel?",
+      "I want to go back to my hostel at KAB",
+      "Where is KAB?",
+      "Bas ke KAB?",
+      "Macam mana nak ke Kolej Aminuddin Baki?",
+      "Saya nak balik asrama KAB",
+      "怎么去 KAB 宿舍？",
+      "去 KAB 坐什么车？",
+      "KAB 在哪里？",
+      "我要回宿舍",
+      "回 KAB 怎么坐车？"
+    ],
+    "answer_en": "🏠 **Kolej Aminuddin Baki (KAB)**:\n• KAB is the main residential college and primary bus hub.\n• Almost **all routes** (Laluan 1-8 + Shuttle) stop at KAB.\n• It serves as the central starting point for most campus bus routes.\n• From any location on campus, just take any bus — most will pass through KAB.",
+    "answer_ms": "🏠 **Kolej Aminuddin Baki (KAB)**:\n• KAB adalah kolej kediaman utama dan hub bas utama kampus.\n• Hampir **semua laluan** (Laluan 1-8 + Shuttle) berhenti di KAB.\n• Ia berfungsi sebagai titik permulaan utama kebanyakan laluan bas.\n• Dari mana-mana lokasi, naik sahaja mana-mana bas — kebanyakan akan lalu KAB.",
+    "answer_zh": "🏠 **Kolej Aminuddin Baki (KAB)**：\n• KAB 是主宿舍区和核心巴士枢纽。\n• 几乎**所有路线**（Laluan 1-8 + 穿梭巴士）都停靠 KAB。\n• 它是大多数校园巴士路线的中央起始点。\n• 从校园任何地方，随便坐一辆巴士基本都会经过 KAB。"
+  },
+  {
+    "id": "hostel_kuo",
+    "category": "landmark",
+    "keywords": [
+      "kuo", "kolej ungku omar", "ungku omar", "第二宿舍"
+    ],
+    "queries": [
+      "How to get to KUO?",
+      "Bus to Kolej Ungku Omar?",
+      "Which bus goes to KUO?",
+      "Where is KUO hostel?",
+      "Bas ke KUO?",
+      "Macam mana nak ke Kolej Ungku Omar?",
+      "KUO kat mana?",
+      "去 KUO 坐什么车？",
+      "KUO 怎么去？",
+      "KUO 在哪里？"
+    ],
+    "answer_en": "🏠 **Kolej Ungku Omar (KUO)**:\n• Stop Code: **KUO**.\n• Service Routes: **Laluan 2**, **Laluan 5**, and **Shuttle Campus**.\n• Located in the northern campus area, near the residential zone.",
+    "answer_ms": "🏠 **Kolej Ungku Omar (KUO)**:\n• Kod Hentian: **KUO**.\n• Laluan: **Laluan 2**, **Laluan 5**, dan **Shuttle Kampus**.\n• Terletak di kawasan utara kampus, berhampiran zon kediaman.",
+    "answer_zh": "🏠 **Kolej Ungku Omar (KUO)**：\n• 停靠站代码：**KUO**。\n• 经停路线：**Laluan 2**、**Laluan 5** 以及 **校区穿梭巴士**。\n• 位于校园北部住宅区。"
+  },
+  {
+    "id": "hostel_khar",
+    "category": "landmark",
+    "keywords": [
+      "khar", "kolej harun", "haruan", "harun aminurrashid", "第三宿舍"
+    ],
+    "queries": [
+      "How to get to KHAR?",
+      "Bus to Kolej Harun Aminurrashid?",
+      "Which bus goes to KHAR?",
+      "Where is KHAR?",
+      "Bas ke KHAR?",
+      "Macam mana nak ke Kolej Harun?",
+      "KHAR kat mana?",
+      "去 KHAR 坐什么车？",
+      "KHAR 怎么去？",
+      "KHAR 在哪里？"
+    ],
+    "answer_en": "🏠 **Kolej Harun Aminurrashid (KHAR)**:\n• Stop Code: **KHAR**.\n• Service Routes: **Laluan 3**, **Laluan 6**, and **Shuttle Campus**.\n• Located in the residential zone, accessible via multiple routes.",
+    "answer_ms": "🏠 **Kolej Harun Aminurrashid (KHAR)**:\n• Kod Hentian: **KHAR**.\n• Laluan: **Laluan 3**, **Laluan 6**, dan **Shuttle Kampus**.\n• Terletak di zon kediaman kampus.",
+    "answer_zh": "🏠 **Kolej Harun Aminurrashid (KHAR)**：\n• 停靠站代码：**KHAR**。\n• 经停路线：**Laluan 3**、**Laluan 6** 以及 **校区穿梭巴士**。\n• 位于校园住宅区。"
+  },
+  {
+    "id": "east_gate",
+    "category": "landmark",
+    "keywords": [
+      "gate", "pintu", "east", "timur", "entrance", "exit", "大门",
+      "东门", "校门", "出口", "入口"
+    ],
+    "queries": [
+      "Where is the East Gate?",
+      "Bus to Pintu Timur?",
+      "How to get to the main gate?",
+      "Which stop is near the campus entrance?",
+      "Bas ke Pintu Timur?",
+      "Di mana pintu masuk kampus?",
+      "Hentian mana dekat pintu masuk?",
+      "东门在哪？",
+      "怎么去校门口？",
+      "校园入口在哪个站？",
+      "去大门口坐什么车？"
+    ],
+    "answer_en": "🚪 **East Gate (Pintu Timur - PT)**:\n• Stop Code: **PT**.\n• This is the main campus entry/exit point.\n• Service Routes: **Laluan 1**, **Laluan 2**, and **Shuttle Campus**.\n• Ideal for students taking Grab/taxi or visiting town.",
+    "answer_ms": "🚪 **Pintu Timur (PT)**:\n• Kod Hentian: **PT**.\n• Ini adalah pintu masuk/keluar utama kampus.\n• Laluan: **Laluan 1**, **Laluan 2**, dan **Shuttle Kampus**.\n• Sesuai untuk pelajar yang menggunakan Grab/teksi atau ke bandar.",
+    "answer_zh": "🚪 **东门（Pintu Timur - PT）**：\n• 停靠站代码：**PT**。\n• 这是校园的主要出入口。\n• 经停路线：**Laluan 1**、**Laluan 2** 以及 **校区穿梭巴士**。\n• 适合打 Grab/出租车或去镇上的同学。"
+  },
+  {
+    "id": "app_usage",
+    "category": "app",
+    "keywords": [
+      "app", "application", "download", "install", "use", "aplikasi",
+      "muat turun", "应用", "下载", "安装", "怎么用", "使用"
+    ],
+    "queries": [
+      "How do I use this app?",
+      "Where can I download the app?",
+      "Is there a mobile app?",
+      "How to install SmartBus?",
+      "What features does the app have?",
+      "Macam mana nak guna app ini?",
+      "Boleh muat turun app tak?",
+      "App ada kat mana?",
+      "这个应用怎么用？",
+      "在哪里下载这个应用？",
+      "有手机版吗？",
+      "SmartBus 怎么安装？"
+    ],
+    "answer_en": "📱 **UPSI SmartBus App Guide**:\n• The app is available for **Android** devices.\n• Features include: **Live Map** (GPS bus tracking), **AI Chat** (this assistant!), **Route Finder**, **Bus & Schedules**, and **Driver Contact**.\n• Use the side menu (☰) to navigate between features.\n• The AI Chat bubble is at the bottom-right of the map screen.",
+    "answer_ms": "📱 **Panduan App UPSI SmartBus**:\n• App ini tersedia untuk peranti **Android**.\n• Ciri-ciri termasuk: **Peta Langsung** (pengesanan GPS bas), **AI Chat** (pembantu ini!), **Route Finder**, **Bus & Schedules**, dan **Hubungi Pemandu**.\n• Gunakan menu sisi (☰) untuk navigasi antara ciri.\n• Gelembung AI Chat terletak di bahagian kanan bawah skrin peta.",
+    "answer_zh": "📱 **UPSI SmartBus 应用指南**：\n• 应用支持 **Android** 设备。\n• 功能包括：**实时地图**（GPS 巴士追踪）、**AI 聊天**（就是我！）、**路线查找器**、**巴士与时刻表** 以及 **联系司机**。\n• 使用侧边菜单（☰）在各功能之间切换。\n• AI 聊天气泡在地图页面的右下角。"
+  },
+  {
+    "id": "emergency",
+    "category": "safety",
+    "keywords": [
+      "emergency", "accident", "danger", "security", "kecemasan",
+      "kemalangan", "bahaya", "keselamatan", "紧急", "事故", "危险",
+      "安全", "报警", "help me"
+    ],
+    "queries": [
+      "There's an emergency on the bus!",
+      "Bus accident, what do I do?",
+      "Campus security number?",
+      "Emergency contact?",
+      "I need help urgently",
+      "Who do I call in an emergency?",
+      "Kecemasan! Siapa nak hubungi?",
+      "Nombor keselamatan kampus?",
+      "Ada kemalangan bas",
+      "紧急情况怎么办？",
+      "校园安全电话是多少？",
+      "巴士出事故了",
+      "紧急联系方式？"
+    ],
+    "answer_en": "🚨 **Emergency Contacts**:\n• **Campus Security (24/7)**: Call the UPSI Security Office immediately.\n• **Malaysian Emergency**: Dial **999** or **112** for police/ambulance.\n• **Bus Incident**: Report to the driver immediately, or contact via the Bus & Schedules page.\n\n⚠️ For immediate danger, please call emergency services first, then notify campus security.",
+    "answer_ms": "🚨 **Nombor Kecemasan**:\n• **Keselamatan Kampus (24/7)**: Hubungi Pejabat Keselamatan UPSI dengan segera.\n• **Kecemasan Malaysia**: Dail **999** atau **112** untuk polis/ambulans.\n• **Insiden Bas**: Laporkan kepada pemandu dengan segera, atau hubungi melalui halaman Bus & Schedules.\n\n⚠️ Untuk bahaya segera, sila hubungi perkhidmatan kecemasan terlebih dahulu, kemudian maklumkan keselamatan kampus.",
+    "answer_zh": "🚨 **紧急联系方式**：\n• **校园保安（24小时）**：立即联系 UPSI 安保办公室。\n• **马来西亚紧急电话**：拨打 **999** 或 **112**（警察/救护车）。\n• **巴士事故**：立即报告给司机，或通过 Bus & Schedules 页面联系。\n\n⚠️ 遇到紧急危险，请先拨打急救电话，再通知校园保安。"
+  }
+]
