@@ -281,19 +281,22 @@ class SemanticChatbotEngine:
                     best_eta = info
             if best_eta:
                 if lang == 'zh':
-                    return (f"\n• 📡 **实时来车（到达 {origin} 接您）**：`{best_eta['bus_id']}` 正前往 **{best_eta['next_stop']}**（车速 {best_eta['speed']} km/h），距 **{origin}** 约 **{best_eta['dist_km']} km**，预计约 **{best_eta['eta_minutes']} 分钟**（约 **{best_eta['arrival_clock']}**）到 **{origin}** 接您！")
+                    return (f"\n📡 **实时来车（{best_eta['bus_id']}）**：正前往 **{best_eta['next_stop']}**，"
+                            f"预计 **~{best_eta['eta_minutes']} 分钟（{best_eta['arrival_clock']}）** 到 **{origin}**")
                 elif lang == 'ms':
-                    return (f"\n• 📡 **Bas Langsung (ke {origin})**: `{best_eta['bus_id']}` sedang menuju ke **{best_eta['next_stop']}** ({best_eta['speed']} km/h), jarak ~**{best_eta['dist_km']} km**, dijangka tiba di **{origin}** dalam ~**{best_eta['eta_minutes']} minit** (~**{best_eta['arrival_clock']}**).")
+                    return (f"\n📡 **Bas Langsung ({best_eta['bus_id']})**: Ke **{best_eta['next_stop']}**, "
+                            f"tiba di **{origin}** dalam **~{best_eta['eta_minutes']} min ({best_eta['arrival_clock']})**")
                 else:
-                    return (f"\n• 📡 **Live Pickup ETA (to {origin})**: `{best_eta['bus_id']}` is heading to **{best_eta['next_stop']}** ({best_eta['speed']} km/h), ~**{best_eta['dist_km']} km** away — arrives at **{origin}** in ~**{best_eta['eta_minutes']} min** (~**{best_eta['arrival_clock']}**).")
+                    return (f"\n📡 **Live Pickup ({best_eta['bus_id']})**: Heading to **{best_eta['next_stop']}**, "
+                            f"arrives **{origin}** in **~{best_eta['eta_minutes']} min ({best_eta['arrival_clock']})**")
         elif matched:
             st = matched[0].get('status', 'Offline')
             if lang == 'zh':
-                return f"\n• 📡 **实时状态**：目前 **{route_name}** 车辆（`{matched[0].get('id')}`）处于 **{st}** 状态，暂未发车。"
+                return f"\n📡 **{route_name}**（{matched[0].get('id')}）：目前 **{st}**"
             elif lang == 'ms':
-                return f"\n• 📡 **Status Langsung**: Bas **{route_name}** (`{matched[0].get('id')}`) kini **{st}**."
+                return f"\n📡 **{route_name}** ({matched[0].get('id')}): **{st}**"
             else:
-                return f"\n• 📡 **Live Status**: **{route_name}** (`{matched[0].get('id')}`) is currently **{st}**."
+                return f"\n📡 **{route_name}** ({matched[0].get('id')}): **{st}**"
         return ""
 
     def _build_embeddings_in_memory(self):
@@ -498,72 +501,79 @@ class SemanticChatbotEngine:
 
                 if lang == 'zh':
                     if is_direct:
-                        alt_str = f"\n• 🔄 备选直达：{', '.join(alt_routes)}" if alt_routes else ""
-                        resp = (f"🗺️ 【路线指引】：从 **{origin}** 直达 **{dest}**！\n"
-                                f"• 推荐搭乘：**{best.get('route')}**\n"
-                                f"• 经停顺序：{path_str}\n"
-                                f"• 预计车程：约 **{ride_m} 分钟**（途经 {best.get('stops_count')} 站）"
-                                f"{live_pickup_line}\n"
-                                f"• 🚶 步行耗时：约 {walk_m} 分钟\n"
-                                f"• 💡 建议：乘车比步行节省约 {max(1, walk_m - ride_m)} 分钟！{alt_str}{time_info_zh}")
+                        walk_note = f"⚡ **比步行省约 {max(1, walk_m - ride_m)} 分钟**（步行 ~{walk_m} 分钟）" if walk_m > ride_m + 2 else f"🚶 步行约 {walk_m} 分钟"
+                        alt_str = f"\n🔄 备选：{', '.join(alt_routes)}" if alt_routes else ""
+                        resp = (
+                            f"🚌 **直达 {best.get('route')} · 约 {ride_m} 分钟**\n"
+                            f"📍 {path_str}（{best.get('stops_count')} 站）\n"
+                            f"{walk_note}"
+                            f"{live_pickup_line}{alt_str}{time_info_zh}"
+                        )
                     else:
-                        walk_faster = walk_m < best.get('est_duration_minutes', 40)
-                        advice_zh = f"💡 建议：直接步行约 {walk_m} 分钟，比等候换乘巴士（约 {best.get('est_duration_minutes')} 分钟）更快捷！" if walk_faster else f"💡 建议：{best.get('advice')}"
+                        total_m = best.get('est_duration_minutes', 40)
+                        wait_m = best.get('wait_time_minutes', 15)
                         leg1_p = " → ".join(best.get('leg1_path', []))
                         leg2_p = " → ".join(best.get('leg2_path', []))
-                        resp = (f"🗺️ 【换乘推荐】：从 **{origin}** 前往 **{dest}**：\n"
-                                f"• 第一程：**{best.get('route_first')}**（{leg1_p}）\n"
-                                f"• 在【**{best.get('transfer_stop')}**】换乘：**{best.get('route_second')}**（{leg2_p}）\n"
-                                f"• 预计车程：约 {ride_m} 分钟，换乘等待约 {best.get('wait_time_minutes')} 分钟"
-                                f"{live_pickup_line}\n"
-                                f"• ⏱ 总耗时：约 **{best.get('est_duration_minutes')} 分钟**\n"
-                                f"• 🚶 步行对比：全程步行约 {walk_m} 分钟\n"
-                                f"• {advice_zh}{time_info_zh}")
+                        if walk_m < total_m:
+                            headline = f"🚶 **最快建议：步行（约 {walk_m} 分钟）**\n换乘巴士共需 **~{total_m} 分钟**（车程 {ride_m} 分 + 等车 {wait_m} 分）"
+                        else:
+                            headline = f"🚌 **在 {best.get('transfer_stop')} 换乘 · 约 {total_m} 分钟**\n⏱ 车程 {ride_m} 分 + 等车 {wait_m} 分（步行约 {walk_m} 分钟）"
+                        resp = (
+                            f"{headline}\n\n"
+                            f"1. **{best.get('route_first')}**：{leg1_p}\n"
+                            f"2. **{best.get('route_second')}**：{leg2_p}"
+                            f"{live_pickup_line}{time_info_zh}"
+                        )
                 elif lang == 'ms':
                     if is_direct:
-                        alt_str = f"\n• 🔄 Alternatif: {', '.join(alt_routes)}" if alt_routes else ""
-                        resp = (f"🗺️ 【Panduan Laluan】：Perjalanan terus dari **{origin}** ke **{dest}**!\n"
-                                f"• Naiki: **{best.get('route')}**\n"
-                                f"• Laluan: {path_str}\n"
-                                f"• Masa perjalanan: ~**{ride_m} minit** ({best.get('stops_count')} hentian)"
-                                f"{live_pickup_line}\n"
-                                f"• 🚶 Alternatif berjalan kaki: ~{walk_m} minit\n"
-                                f"• 💡 Nasihat: Menaiki bas menjimatkan ~{max(1, walk_m - ride_m)} minit!{alt_str}{time_info_ms}")
+                        walk_note = f"⚡ **Jimat ~{max(1, walk_m - ride_m)} min** berbanding jalan kaki (~{walk_m} min)" if walk_m > ride_m + 2 else f"🚶 Jalan kaki ~{walk_m} min"
+                        alt_str = f"\n🔄 Alternatif: {', '.join(alt_routes)}" if alt_routes else ""
+                        resp = (
+                            f"🚌 **Naik {best.get('route')} · ~{ride_m} min**\n"
+                            f"📍 {path_str} ({best.get('stops_count')} hentian)\n"
+                            f"{walk_note}"
+                            f"{live_pickup_line}{alt_str}{time_info_ms}"
+                        )
                     else:
-                        walk_faster = walk_m < best.get('est_duration_minutes', 40)
-                        advice_ms = f"💡 Nasihat: Berjalan kaki terus (~{walk_m} minit) adalah lebih pantas berbanding menunggu pertukaran bas (~{best.get('est_duration_minutes')} minit)!" if walk_faster else f"💡 Nasihat: {best.get('advice')}"
+                        total_m = best.get('est_duration_minutes', 40)
+                        wait_m = best.get('wait_time_minutes', 15)
                         leg1_p = " → ".join(best.get('leg1_path', []))
                         leg2_p = " → ".join(best.get('leg2_path', []))
-                        resp = (f"🗺️ 【Pertukaran Laluan】：Dari **{origin}** ke **{dest}**:\n"
-                                f"• Bas 1: **{best.get('route_first')}** ({leg1_p})\n"
-                                f"• Tukar di 【**{best.get('transfer_stop')}**】 ke **{best.get('route_second')}** ({leg2_p})\n"
-                                f"• Masa perjalanan bas: ~{ride_m} minit, menunggu pertukaran ~{best.get('wait_time_minutes')} minit"
-                                f"{live_pickup_line}\n"
-                                f"• ⏱ Jumlah masa anggaran: ~**{best.get('est_duration_minutes')} minit**\n"
-                                f"• 🚶 Berjalan kaki: ~{walk_m} minit\n"
-                                f"• {advice_ms}{time_info_ms}")
+                        if walk_m < total_m:
+                            headline = f"🚶 **Paling Pantas: Jalan Kaki (~{walk_m} min)**\nPertukaran bas ambil **~{total_m} min** ({ride_m}m perjalanan + {wait_m}m tunggu)."
+                        else:
+                            headline = f"🚌 **Tukar di {best.get('transfer_stop')} · ~{total_m} min**\n⏱ {ride_m}m perjalanan + {wait_m}m tunggu (Jalan kaki ~{walk_m} min)"
+                        resp = (
+                            f"{headline}\n\n"
+                            f"1. **{best.get('route_first')}**: {leg1_p}\n"
+                            f"2. **{best.get('route_second')}**: {leg2_p}"
+                            f"{live_pickup_line}{time_info_ms}"
+                        )
                 else:
                     if is_direct:
-                        alt_str = f"\n• 🔄 Alternatives: {', '.join(alt_routes)}" if alt_routes else ""
-                        resp = (f"🗺️ **Route Recommendation**: Direct ride from **{origin}** to **{dest}**!\n"
-                                f"• Take: **{best.get('route')}**\n"
-                                f"• Path: {path_str}\n"
-                                f"• Estimated ride: ~**{ride_m} min** ({best.get('stops_count')} stops)"
-                                f"{live_pickup_line}\n"
-                                f"• 🚶 Walking alternative: ~{walk_m} min\n"
-                                f"• 💡 Advice: Taking the bus saves ~{max(1, walk_m - ride_m)} min!{alt_str}{time_info_en}")
+                        walk_note = f"⚡ **Saves ~{max(1, walk_m - ride_m)} min** vs walking (~{walk_m} min)" if walk_m > ride_m + 2 else f"🚶 Walking takes ~{walk_m} min"
+                        alt_str = f"\n🔄 Also: {', '.join(alt_routes)}" if alt_routes else ""
+                        resp = (
+                            f"🚌 **Take {best.get('route')} · ~{ride_m} min**\n"
+                            f"📍 {path_str} ({best.get('stops_count')} stops)\n"
+                            f"{walk_note}"
+                            f"{live_pickup_line}{alt_str}{time_info_en}"
+                        )
                     else:
-                        walk_faster = walk_m < best.get('est_duration_minutes', 40)
-                        advice_en = f"💡 Advice: Walking directly (~{walk_m} min) is actually much faster than waiting for a transfer (~{best.get('est_duration_minutes')} min)!" if walk_faster else f"💡 Advice: {best.get('advice')}"
+                        total_m = best.get('est_duration_minutes', 40)
+                        wait_m = best.get('wait_time_minutes', 15)
                         leg1_p = " → ".join(best.get('leg1_path', []))
                         leg2_p = " → ".join(best.get('leg2_path', []))
-                        resp = (f"🗺️ **Transfer Route**: From **{origin}** to **{dest}**:\n"
-                                f"• Leg 1: **{best.get('route_first')}** ({leg1_p})\n"
-                                f"• Transfer at [**{best.get('transfer_stop')}**] → **{best.get('route_second')}** ({leg2_p})\n"
-                                f"• Bus ride: ~{ride_m} min, transfer wait: ~{best.get('wait_time_minutes')} min."
-                                f"{live_pickup_line}\n"
-                                f"• ⏱ Total estimated: ~**{best.get('est_duration_minutes')} min** (vs ~{walk_m} min walking).\n"
-                                f"• {advice_en}{time_info_en}")
+                        if walk_m < total_m:
+                            headline = f"🚶 **Fastest: Walk (~{walk_m} min)**\nTransfer bus takes **~{total_m} min** ({ride_m}m ride + {wait_m}m wait)."
+                        else:
+                            headline = f"🚌 **Transfer at {best.get('transfer_stop')} · ~{total_m} min**\n⏱ {ride_m}m ride + {wait_m}m wait (Walk ~{walk_m} min)"
+                        resp = (
+                            f"{headline}\n\n"
+                            f"1. **{best.get('route_first')}**: {leg1_p}\n"
+                            f"2. **{best.get('route_second')}**: {leg2_p}"
+                            f"{live_pickup_line}{time_info_en}"
+                        )
 
                 route_entities = [best.get('route')] if is_direct else [best.get('route_first'), best.get('route_second')]
                 return {
@@ -601,15 +611,15 @@ class SemanticChatbotEngine:
                     live_lines = []
                     for r_name, r_stops in routes_map.items():
                         line = self._format_live_pickup_line(target_stop, r_name, r_stops, live_buses, lang)
-                        if line and "📡 **实时来车" in line or "📡 **Bas Langsung" in line or "📡 **Live Pickup" in line:
+                        if line and ("📡 **实时来车" in line or "📡 **Bas Langsung" in line or "📡 **Live Pickup" in line):
                             live_lines.append(line.strip())
                     live_block = ("\n\n" + "\n".join(live_lines)) if live_lines else ""
                     if lang == 'zh':
-                        resp = f"🚌 今日经过 **{target_stop}（{stop_full}）** 的巴士路线共有 **{len(routes_map)}** 条：\n{joined}{live_block}\n\n💡 提示：直接告诉我起点和终点（例如 \"从 KAB 去 {target_stop}\"），我能为您规划最优乘车方案！"
+                        resp = f"🚌 经过 **{target_stop}（{stop_full}）** 的路线（共 {len(routes_map)} 条）：\n{joined}{live_block}\n\n💡 试试问：\"KAB 到 {target_stop}\""
                     elif lang == 'ms':
-                        resp = f"🚌 Terdapat **{len(routes_map)}** laluan bas aktif melalui **{target_stop} ({stop_full})** hari ini:\n{joined}{live_block}\n\n💡 Tip: Nyatakan lokasi asal & destinasi (cth: \"Dari KAB ke {target_stop}\") untuk cadangan terbaik!"
+                        resp = f"🚌 **{len(routes_map)}** laluan melalui **{target_stop} ({stop_full})**:\n{joined}{live_block}\n\n💡 Cuba tanya: \"KAB ke {target_stop}\""
                     else:
-                        resp = f"🚌 **{len(routes_map)}** active routes serve **{target_stop} ({stop_full})** today:\n{joined}{live_block}\n\n💡 Tip: Tell me your origin and destination (e.g., \"KAB to {target_stop}\") for exact travel time!"
+                        resp = f"🚌 **{len(routes_map)}** routes serve **{target_stop} ({stop_full})**:\n{joined}{live_block}\n\n💡 Try: \"KAB to {target_stop}\""
                 else:
                     resp = f"No active routes found serving {target_stop} today."
 

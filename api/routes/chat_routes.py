@@ -59,9 +59,8 @@ def handle_chat():
         try:
             crowd_data = crowd_predictor.predict_crowd(stop_name)
             result['response'] = (
-                f"Ridership Analysis for [{stop_name}]:\n"
-                f"• Crowd Level: {crowd_data['crowd_label']} (Index: {crowd_data['crowd_index']}/100)\n"
-                f"• Advisory: {crowd_data['advice']}"
+                f"👥 **{stop_name} Crowd: {crowd_data['crowd_label']}** ({crowd_data['crowd_index']}/100)\n"
+                f"💡 {crowd_data['advice']}"
             )
         except Exception:
             pass  # Keep original response if crowd prediction fails

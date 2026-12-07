@@ -220,7 +220,7 @@ def run_transfer_finetune(base_model_path: str = 'models/xgboost_eta_model.pkl',
     rects2 = ax.bar(x + width / 2, tuned_vals, width, label='UPSI Fine-Tuned Model', color='#10B981')
 
     ax.set_ylabel('Error in Seconds (Lower is better)')
-    ax.set_title(f'Transfer Learning: Base vs Fine-Tuned (R2: {r2_tuned:.3f})')
+    ax.set_title('Transfer Learning: Base vs Fine-Tuned')
     ax.set_xticks(x)
     ax.set_xticklabels(metrics_labels)
     ax.legend()

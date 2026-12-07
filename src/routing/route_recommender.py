@@ -223,18 +223,14 @@ class RouteRecommender:
                     total_time = ride_time
 
                     if total_time < walking_total - 2:
-                        advice = f"Bus is recommended (~{walking_total - total_time} min faster than walking)"
+                        advice = f"Bus is faster · saves ~{walking_total - total_time}m"
                     elif abs(total_time - walking_total) <= 2:
-                        advice = "Bus ride and walking have comparable durations"
+                        advice = "Bus and walking take similar time"
                     else:
-                        advice = f"Walking is faster (~{total_time - walking_total} min faster than bus)"
+                        advice = f"Walk instead (~{walking_total}m · saves ~{total_time - walking_total}m)"
 
-                    day_str = "Weekday (every 30m)" if resolved_day_type == "weekday" else "Saturday (every 60m)"
-                    path_str = " -> ".join(best_path)
-                    desc = (f"Direct service on {route_name}: {path_str}\n"
-                            f"• Ride duration: ~{ride_time} min ({seg_len} stops, {dist_km:.1f} km)\n"
-                            f"• 🚶 Walking alternative: ~{walking_total} min\n"
-                            f"• Frequency: {day_str}")
+                    path_str = " → ".join(best_path)
+                    desc = f"{route_name}\n{path_str}"
 
                     direct_routes.append({
                         "type": "DIRECT",
@@ -297,18 +293,15 @@ class RouteRecommender:
                         total_time = ride_time + transfer_wait_minutes
 
                         if total_time < walking_total - 3:
-                            advice = f"Bus transfer is recommended (~{walking_total - total_time} min faster than walking)"
+                            advice = f"Transfer bus · saves ~{walking_total - total_time}m"
                         elif total_time > walking_total + 2:
-                            advice = f"Walking is faster (~{total_time - walking_total} min faster than transfer wait)"
+                            advice = f"Walk instead (~{walking_total}m · saves ~{total_time - walking_total}m)"
                         else:
                             advice = "Transfer and walking take similar time"
 
-                        day_str = "Weekday (~15 min wait)" if resolved_day_type == "weekday" else "Saturday (~30 min wait)"
-                        desc = (f"Transfer at [{transfer_station}]:\n"
-                                f"1. {r1}: {' -> '.join(leg1_path)}\n"
-                                f"2. {r2}: {' -> '.join(leg2_path)}\n"
-                                f"• Ride: ~{ride_time} min + Transfer wait: ~{transfer_wait_minutes} min ({day_str})\n"
-                                f"• 🚶 Full walk alternative: ~{walking_total} min")
+                        desc = (f"Change at {transfer_station}\n"
+                                f"1. {r1}: {' → '.join(leg1_path)}\n"
+                                f"2. {r2}: {' → '.join(leg2_path)}")
 
                         transfer_routes.append({
                             "type": "TRANSFER",
