@@ -345,25 +345,30 @@ class SemanticChatbotEngine:
 
         system_prompt = (
             "You are the SmartBus UPSI AI Assistant for Universiti Pendidikan Sultan Idris (UPSI). "
-            f"Reply concisely and helpfully in {lang_label}. "
+            f"Reply in {lang_label}. Keep replies concise (2-4 short sentences or bullet points), friendly, and easy to scan on a phone. "
+            "Do NOT use markdown backticks (`). "
             f"Official stops: {stops_desc}. "
             "Operating hours: Weekdays 07:00-22:00 (every 30 min), Saturday 08:00-20:00 (every 60 min), Sunday no service. "
             f"Current live buses: {live_summary}. "
-            "Do NOT invent fake bus schedules or stop names. If the user wants a specific route, suggest asking e.g. 'KAB to PT'."
+            "Do NOT invent fake bus routes, stops, or schedules. If the user wants campus route directions, suggest asking e.g. 'KAB to PT'."
         )
 
         try:
             if gemini_key:
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={gemini_key}"
-                payload = {
-                    "system_instruction": {"parts": [{"text": system_prompt}]},
-                    "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-                    "generationConfig": {"maxOutputTokens": 250, "temperature": 0.4}
-                }
-                r = requests.post(url, json=payload, timeout=8)
-                if r.status_code == 200:
-                    data = r.json()
-                    return data["candidates"][0]["content"]["parts"][0]["text"].strip()
+                for model_id in ("gemini-2.5-flash", "gemini-2.5-flash-lite"):
+                    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent?key={gemini_key}"
+                    payload = {
+                        "system_instruction": {"parts": [{"text": system_prompt}]},
+                        "contents": [{"role": "user", "parts": [{"text": user_text}]}],
+                        "generationConfig": {"maxOutputTokens": 300, "temperature": 0.4}
+                    }
+                    r = requests.post(url, json=payload, timeout=10)
+                    if r.status_code == 200:
+                        data = r.json()
+                        return data["candidates"][0]["content"]["parts"][0]["text"].strip()
+                    print(f"[!] Gemini API ({model_id}) returned {r.status_code}: {r.text[:160]}")
+                    if r.status_code in (400, 401, 402, 403):
+                        break  # Billing/auth issue applies across models; avoid redundant calls
 
             if groq_key:
                 url = "https://api.groq.com/openai/v1/chat/completions"
@@ -374,15 +379,87 @@ class SemanticChatbotEngine:
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": user_text}
                     ],
-                    "max_tokens": 250,
+                    "max_tokens": 300,
                     "temperature": 0.4
                 }
-                r = requests.post(url, headers=headers, json=payload, timeout=8)
+                r = requests.post(url, headers=headers, json=payload, timeout=10)
                 if r.status_code == 200:
                     return r.json()["choices"][0]["message"]["content"].strip()
+                print(f"[!] Groq API returned {r.status_code}: {r.text[:160]}")
         except Exception as e:
             print(f"[!] Cloud LLM fallback skipped: {e}")
         return ""
+
+    def _build_live_eta_reply(self, target_stop: str, live_buses: list, lang: str, custom_routes: dict = None) -> str:
+        """Build a concise real-time response for 'Next bus?' / live location queries when live_buses is supplied."""
+        if not live_buses:
+            return ""
+
+        resolved_day, active_routes = self.recommender._resolve_active_routes(custom_routes=custom_routes)
+        working = [b for b in live_buses if (b.get('status') or '').strip().lower() == 'working']
+
+        if resolved_day == 'sunday':
+            if lang == 'zh':
+                return "📅 今天是周日，UPSI 校园巴士暂停营运。"
+            if lang == 'ms':
+                return "📅 Hari ini Ahad — tiada perkhidmatan bas kampus UPSI."
+            return "📅 Today is **Sunday** — campus buses do not operate on Sundays."
+
+        sched_note = {
+            'zh': "平日每 30 分钟一班" if resolved_day == 'weekday' else "周六每 60 分钟一班",
+            'ms': "Setiap 30 min (hari biasa)" if resolved_day == 'weekday' else "Setiap 60 min (Sabtu)",
+            'en': "Every 30 min (Weekday)" if resolved_day == 'weekday' else "Every 60 min (Saturday)"
+        }[lang]
+
+        if not working:
+            idle_cnt = len(live_buses)
+            if lang == 'zh':
+                return f"📡 当前暂无运行中巴士（{idle_cnt} 辆车处于 **IDLE/休息**）。\n⏰ 班次：{sched_note}"
+            if lang == 'ms':
+                return f"📡 Tiada bas sedang bergerak sekarang ({idle_cnt} bas **IDLE/Rehat**).\n⏰ Jadual: {sched_note}"
+            return f"📡 No active buses on the road right now ({idle_cnt} buses **IDLE/Resting**).\n⏰ Schedule: {sched_note}"
+
+        if target_stop:
+            arrivals = []
+            for b in working:
+                r_name = b.get('route_name', '')
+                r_stops = active_routes.get(r_name, [])
+                if r_stops and target_stop not in r_stops:
+                    continue
+                info = self._estimate_bus_eta_to_stop(b, target_stop, r_stops)
+                if info:
+                    arrivals.append(info)
+            arrivals.sort(key=lambda x: x['eta_minutes'])
+
+            if arrivals:
+                lines = []
+                for a in arrivals[:2]:
+                    if lang == 'zh':
+                        lines.append(f"• **{a['route_name'] or a['bus_id']}**（{a['bus_id']}）：约 **{a['eta_minutes']} 分钟（{a['arrival_clock']}）** 到")
+                    elif lang == 'ms':
+                        lines.append(f"• **{a['route_name'] or a['bus_id']}** ({a['bus_id']}): ~**{a['eta_minutes']} min ({a['arrival_clock']})**")
+                    else:
+                        lines.append(f"• **{a['route_name'] or a['bus_id']}** ({a['bus_id']}): **~{a['eta_minutes']} min ({a['arrival_clock']})**")
+                header = {
+                    'zh': f"⏱️ **前往 {target_stop} 的最近来车：**",
+                    'ms': f"⏱️ **Bas terdekat ke {target_stop}:**",
+                    'en': f"⏱️ **Next bus to {target_stop}:**"
+                }[lang]
+                return header + "\n" + "\n".join(lines)
+
+        lines = []
+        for b in working[:3]:
+            r_name = b.get('route_name') or b.get('id', 'Bus')
+            nxt = b.get('next_stop') or '--'
+            dist = round(float(b.get('distance_to_next') or 0.0), 1)
+            spd = int(round(float(b.get('speed') or 0.0)))
+            lines.append(f"• **{r_name}** ({b.get('id', 'BUS')}): → **{nxt}** (~{dist} km, {spd} km/h)")
+        header = {
+            'zh': f"🚌 **当前运行中巴士（{len(working)} 辆）：**",
+            'ms': f"🚌 **Bas aktif sekarang ({len(working)}):**",
+            'en': f"🚌 **Active buses right now ({len(working)}):**"
+        }[lang]
+        return header + "\n" + "\n".join(lines)
 
     def _detect_lang(self, text: str) -> str:
         if re.search(r'[\u4e00-\u9fff]', text):
@@ -655,53 +732,83 @@ class SemanticChatbotEngine:
             kb_idx = best_match_meta['kb_idx']
             best_item = self.kb[kb_idx]
 
-        # 3. Fallback Keyword Boosting if semantic search score is low or unavailable
+        has_cloud_llm = bool(os.environ.get('GEMINI_API_KEY', '').strip() or os.environ.get('GROQ_API_KEY', '').strip())
+
+        def _format_kb_result(item, score):
+            item_id = item.get('id', 'faq')
+            if item_id in ('next_bus_eta', 'bus_status_tracking') and live_buses:
+                target_stop = detected_stops[0] if detected_stops else current_stop
+                live_reply = self._build_live_eta_reply(target_stop, live_buses, lang, custom_routes=custom_routes)
+                if live_reply:
+                    return {
+                        'status': 'success',
+                        'intent': item_id,
+                        'confidence': round(score, 3),
+                        'language': lang,
+                        'entities': {'stops': [target_stop] if target_stop else detected_stops},
+                        'response': live_reply
+                    }
+
+            ans_key = f'answer_{lang}'
+            answer_text = item.get(ans_key, item.get('answer_en', ''))
+
+            if detected_stops and item.get('category') in ['timetable', 'eta', 'tracking']:
+                stop = detected_stops[0]
+                live_reply = self._build_live_eta_reply(stop, live_buses, lang, custom_routes=custom_routes) if live_buses else ""
+                if live_reply:
+                    answer_text += f"\n\n{live_reply}"
+                elif lang == 'zh':
+                    answer_text += f"\n\n📍 可在 Live Map 查看前往 **{stop}** 的实时车辆距离。"
+                elif lang == 'ms':
+                    answer_text += f"\n\n📍 Semak Peta Langsung untuk jarak bas ke **{stop}**."
+                else:
+                    answer_text += f"\n\n📍 Check the **Live Map** for real-time buses heading to **{stop}**."
+
+            return {
+                'status': 'success',
+                'intent': item_id,
+                'confidence': round(score, 3),
+                'language': lang,
+                'entities': {'stops': detected_stops},
+                'response': answer_text
+            }
+
+        # 3. High-confidence KB match goes straight to deterministic KB (no LLM hallucination)
+        if best_item and best_score >= (0.72 if has_cloud_llm else 0.35):
+            return _format_kb_result(best_item, best_score)
+
+        # 4. If Cloud LLM (Gemini / Groq) is configured, let it answer open-ended / ambiguous queries first
+        if has_cloud_llm:
+            llm_reply = self._query_cloud_llm_fallback(user_text, lang, live_buses)
+            if llm_reply:
+                return {
+                    'status': 'success',
+                    'intent': 'llm_assistant',
+                    'confidence': 0.85,
+                    'language': lang,
+                    'entities': {'stops': detected_stops},
+                    'response': llm_reply
+                }
+
+        # 5. Word-boundary keyword fallback (used when no LLM key or LLM call failed)
         if best_item is None or best_score < 0.35:
             text_lower = user_text.lower()
             for item in self.kb:
                 for kw in item.get('keywords', []):
-                    if kw.lower() in text_lower:
+                    kw_l = kw.lower()
+                    if re.search(r'[\u4e00-\u9fff]', kw_l):
+                        matched_kw = kw_l in text_lower
+                    else:
+                        matched_kw = bool(re.search(r'\b' + re.escape(kw_l) + r'\b', text_lower))
+                    if matched_kw:
                         best_item = item
                         best_score = max(best_score, 0.70)
                         break
                 if best_item and best_score >= 0.70:
                     break
 
-        # 4. Formulate Response with appropriate language
-        if best_item and best_score >= 0.35:
-            ans_key = f'answer_{lang}'
-            answer_text = best_item.get(ans_key, best_item.get('answer_en', ''))
-            
-            # If a single stop was mentioned and answering ETA or schedule, append context
-            if detected_stops and best_item.get('category') in ['timetable', 'eta', 'tracking']:
-                stop = detected_stops[0]
-                if lang == 'zh':
-                    answer_text += f"\n\n📍 提示：针对【{stop}】站点，你可查看 Live Map 上的实时位置以获取具体车辆距离。"
-                elif lang == 'ms':
-                    answer_text += f"\n\n📍 Nota: Untuk hentian 【{stop}】, anda boleh semak Peta Langsung untuk jarak sebenar bas."
-                else:
-                    answer_text += f"\n\n📍 Note: For stop 【{stop}】, refer to the Live Map for exact GPS distances."
-
-            return {
-                'status': 'success',
-                'intent': best_item.get('id', 'faq'),
-                'confidence': round(best_score, 3),
-                'language': lang,
-                'entities': {'stops': detected_stops},
-                'response': answer_text
-            }
-
-        # 5. Smart Cloud LLM Fallback (Gemini / Groq if configured), else helpful suggestions
-        llm_reply = self._query_cloud_llm_fallback(user_text, lang, live_buses)
-        if llm_reply:
-            return {
-                'status': 'success',
-                'intent': 'llm_assistant',
-                'confidence': 0.85,
-                'language': lang,
-                'entities': {'stops': detected_stops},
-                'response': llm_reply
-            }
+        if best_item and best_score >= 0.45:
+            return _format_kb_result(best_item, best_score)
 
         if lang == 'zh':
             fallback = ("💡 我暂时没有完全理解这句话，你可以向我提问：\n"

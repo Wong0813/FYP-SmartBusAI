@@ -52,16 +52,36 @@ def handle_chat():
             "response": "Sorry, an internal error occurred. Please try again."
         }), 500
 
-    # Optional augment: if crowd intent is triggered and stop identified
+    # Optional augment: if crowd intent is triggered, use mentioned stop or user's current_stop
     if result.get('intent') == 'crowd_query':
         stops = result.get('entities', {}).get('stops', [])
-        stop_name = stops[0] if stops else "KAB"
+        stop_name = stops[0] if stops else (current_stop.upper() if current_stop else "KAB")
+        lang = result.get('language', 'en')
         try:
             crowd_data = crowd_predictor.predict_crowd(stop_name)
-            result['response'] = (
-                f"👥 **{stop_name} Crowd: {crowd_data['crowd_label']}** ({crowd_data['crowd_index']}/100)\n"
-                f"💡 {crowd_data['advice']}"
-            )
+            idx = crowd_data['crowd_index']
+            lvl = crowd_data['crowd_level']
+            if lang == 'zh':
+                label_zh = {'HIGH': '较拥挤', 'MEDIUM': '中等', 'LOW': '较宽松'}.get(lvl, crowd_data['crowd_label'])
+                adv_zh = {
+                    'HIGH': '当前候车人数较多，建议提前 8–10 分钟到站。',
+                    'MEDIUM': '客流正常，通常可以顺利上车。',
+                    'LOW': '乘客较少，座位充足。'
+                }.get(lvl, crowd_data['advice'])
+                result['response'] = f"👥 **{stop_name} 拥挤度：{label_zh}**（指数 {idx}/100）\n💡 {adv_zh}"
+            elif lang == 'ms':
+                label_ms = {'HIGH': 'Sesak', 'MEDIUM': 'Sederhana', 'LOW': 'Tidak Sesak'}.get(lvl, crowd_data['crowd_label'])
+                adv_ms = {
+                    'HIGH': 'Penumpang agak ramai — digalakkan tiba 8–10 minit awal.',
+                    'MEDIUM': 'Aliran penumpang biasa dan tempat duduk masih mudah didapati.',
+                    'LOW': 'Penumpang kurang — banyak tempat duduk tersedia.'
+                }.get(lvl, crowd_data['advice'])
+                result['response'] = f"👥 **Tahap Sesak {stop_name}: {label_ms}** ({idx}/100)\n💡 {adv_ms}"
+            else:
+                result['response'] = (
+                    f"👥 **{stop_name} Crowd: {crowd_data['crowd_label']}** ({idx}/100)\n"
+                    f"💡 {crowd_data['advice']}"
+                )
         except Exception:
             pass  # Keep original response if crowd prediction fails
 
